@@ -1,0 +1,2 @@
+/usr/bin/ar qc libuav_metrics.a CMakeFiles/uav_metrics.dir/metrics_collector.cc.o
+/usr/bin/ranlib libuav_metrics.a

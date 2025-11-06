@@ -1,0 +1,669 @@
+/usr/bin/cmake -S/mnt/e/minor-aodv/uav-crypto-aodv -B/mnt/e/minor-aodv/uav-crypto-aodv/build --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/gmake  -f CMakeFiles/Makefile2 scenario_auth_to_bs
+gmake[1]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+/usr/bin/cmake -S/mnt/e/minor-aodv/uav-crypto-aodv -B/mnt/e/minor-aodv/uav-crypto-aodv/build --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/cmake -E cmake_progress_start /mnt/e/minor-aodv/uav-crypto-aodv/build/CMakeFiles 13
+/usr/bin/gmake  -f CMakeFiles/Makefile2 src/main/CMakeFiles/scenario_auth_to_bs.dir/all
+gmake[2]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+/usr/bin/gmake  -f src/metrics/CMakeFiles/uav_metrics.dir/build.make src/metrics/CMakeFiles/uav_metrics.dir/depend
+gmake[3]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /mnt/e/minor-aodv/uav-crypto-aodv /mnt/e/minor-aodv/uav-crypto-aodv/src/metrics /mnt/e/minor-aodv/uav-crypto-aodv/build /mnt/e/minor-aodv/uav-crypto-aodv/build/src/metrics /mnt/e/minor-aodv/uav-crypto-aodv/build/src/metrics/CMakeFiles/uav_metrics.dir/DependInfo.cmake "--color="
+gmake[3]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+/usr/bin/gmake  -f src/metrics/CMakeFiles/uav_metrics.dir/build.make src/metrics/CMakeFiles/uav_metrics.dir/build
+gmake[3]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+[  7%] Building CXX object src/metrics/CMakeFiles/uav_metrics.dir/metrics_collector.cc.o
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/metrics && /usr/bin/c++  -I/mnt/e/minor-aodv/uav-crypto-aodv/src -I/home/rky_cse/ns-3.46/build/include -I/mnt/e/minor-aodv/uav-crypto-aodv/src/metrics -isystem /home/rky_cse/ns-3.46 -O3 -DNDEBUG -std=c++20 -fPIC -MD -MT src/metrics/CMakeFiles/uav_metrics.dir/metrics_collector.cc.o -MF CMakeFiles/uav_metrics.dir/metrics_collector.cc.o.d -o CMakeFiles/uav_metrics.dir/metrics_collector.cc.o -c /mnt/e/minor-aodv/uav-crypto-aodv/src/metrics/metrics_collector.cc
+[ 15%] Linking CXX static library libuav_metrics.a
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/metrics && /usr/bin/cmake -P CMakeFiles/uav_metrics.dir/cmake_clean_target.cmake
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/metrics && /usr/bin/cmake -E cmake_link_script CMakeFiles/uav_metrics.dir/link.txt --verbose=1
+/usr/bin/ar qc libuav_metrics.a CMakeFiles/uav_metrics.dir/metrics_collector.cc.o
+/usr/bin/ranlib libuav_metrics.a
+gmake[3]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+[ 15%] Built target uav_metrics
+/usr/bin/gmake  -f src/crypto/CMakeFiles/crypto_backends.dir/build.make src/crypto/CMakeFiles/crypto_backends.dir/depend
+gmake[3]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /mnt/e/minor-aodv/uav-crypto-aodv /mnt/e/minor-aodv/uav-crypto-aodv/src/crypto /mnt/e/minor-aodv/uav-crypto-aodv/build /mnt/e/minor-aodv/uav-crypto-aodv/build/src/crypto /mnt/e/minor-aodv/uav-crypto-aodv/build/src/crypto/CMakeFiles/crypto_backends.dir/DependInfo.cmake "--color="
+gmake[3]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+/usr/bin/gmake  -f src/crypto/CMakeFiles/crypto_backends.dir/build.make src/crypto/CMakeFiles/crypto_backends.dir/build
+gmake[3]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+[ 23%] Building CXX object src/crypto/CMakeFiles/crypto_backends.dir/backend_libsodium.cc.o
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/crypto && /usr/bin/c++ -DUSE_LIBSODIUM -I/mnt/e/minor-aodv/uav-crypto-aodv/src -I/home/rky_cse/ns-3.46/build/include -I/mnt/e/minor-aodv/uav-crypto-aodv/src/crypto -O3 -DNDEBUG -std=c++20 -fPIC -MD -MT src/crypto/CMakeFiles/crypto_backends.dir/backend_libsodium.cc.o -MF CMakeFiles/crypto_backends.dir/backend_libsodium.cc.o.d -o CMakeFiles/crypto_backends.dir/backend_libsodium.cc.o -c /mnt/e/minor-aodv/uav-crypto-aodv/src/crypto/backend_libsodium.cc
+[ 30%] Building CXX object src/crypto/CMakeFiles/crypto_backends.dir/backend_openssl.cc.o
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/crypto && /usr/bin/c++ -DUSE_LIBSODIUM -I/mnt/e/minor-aodv/uav-crypto-aodv/src -I/home/rky_cse/ns-3.46/build/include -I/mnt/e/minor-aodv/uav-crypto-aodv/src/crypto -O3 -DNDEBUG -std=c++20 -fPIC -MD -MT src/crypto/CMakeFiles/crypto_backends.dir/backend_openssl.cc.o -MF CMakeFiles/crypto_backends.dir/backend_openssl.cc.o.d -o CMakeFiles/crypto_backends.dir/backend_openssl.cc.o -c /mnt/e/minor-aodv/uav-crypto-aodv/src/crypto/backend_openssl.cc
+[ 38%] Linking CXX static library libcrypto_backends.a
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/crypto && /usr/bin/cmake -P CMakeFiles/crypto_backends.dir/cmake_clean_target.cmake
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/crypto && /usr/bin/cmake -E cmake_link_script CMakeFiles/crypto_backends.dir/link.txt --verbose=1
+/usr/bin/ar qc libcrypto_backends.a CMakeFiles/crypto_backends.dir/backend_libsodium.cc.o CMakeFiles/crypto_backends.dir/backend_openssl.cc.o
+/usr/bin/ranlib libcrypto_backends.a
+gmake[3]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+[ 38%] Built target crypto_backends
+/usr/bin/gmake  -f src/aodv_integration/CMakeFiles/uav_aodv_ext.dir/build.make src/aodv_integration/CMakeFiles/uav_aodv_ext.dir/depend
+gmake[3]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /mnt/e/minor-aodv/uav-crypto-aodv /mnt/e/minor-aodv/uav-crypto-aodv/src/aodv_integration /mnt/e/minor-aodv/uav-crypto-aodv/build /mnt/e/minor-aodv/uav-crypto-aodv/build/src/aodv_integration /mnt/e/minor-aodv/uav-crypto-aodv/build/src/aodv_integration/CMakeFiles/uav_aodv_ext.dir/DependInfo.cmake "--color="
+gmake[3]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+/usr/bin/gmake  -f src/aodv_integration/CMakeFiles/uav_aodv_ext.dir/build.make src/aodv_integration/CMakeFiles/uav_aodv_ext.dir/build
+gmake[3]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+[ 46%] Building CXX object src/aodv_integration/CMakeFiles/uav_aodv_ext.dir/aodv_helper_ext.cc.o
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/aodv_integration && /usr/bin/c++  -I/mnt/e/minor-aodv/uav-crypto-aodv/src -I/home/rky_cse/ns-3.46/build/include -I/mnt/e/minor-aodv/uav-crypto-aodv/src/aodv_integration -isystem /home/rky_cse/ns-3.46 -O3 -DNDEBUG -std=c++20 -fPIC -MD -MT src/aodv_integration/CMakeFiles/uav_aodv_ext.dir/aodv_helper_ext.cc.o -MF CMakeFiles/uav_aodv_ext.dir/aodv_helper_ext.cc.o.d -o CMakeFiles/uav_aodv_ext.dir/aodv_helper_ext.cc.o -c /mnt/e/minor-aodv/uav-crypto-aodv/src/aodv_integration/aodv_helper_ext.cc
+[ 53%] Linking CXX static library libuav_aodv_ext.a
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/aodv_integration && /usr/bin/cmake -P CMakeFiles/uav_aodv_ext.dir/cmake_clean_target.cmake
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/aodv_integration && /usr/bin/cmake -E cmake_link_script CMakeFiles/uav_aodv_ext.dir/link.txt --verbose=1
+/usr/bin/ar qc libuav_aodv_ext.a CMakeFiles/uav_aodv_ext.dir/aodv_helper_ext.cc.o
+/usr/bin/ranlib libuav_aodv_ext.a
+gmake[3]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+[ 53%] Built target uav_aodv_ext
+/usr/bin/gmake  -f src/energy/CMakeFiles/uav_energy.dir/build.make src/energy/CMakeFiles/uav_energy.dir/depend
+gmake[3]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /mnt/e/minor-aodv/uav-crypto-aodv /mnt/e/minor-aodv/uav-crypto-aodv/src/energy /mnt/e/minor-aodv/uav-crypto-aodv/build /mnt/e/minor-aodv/uav-crypto-aodv/build/src/energy /mnt/e/minor-aodv/uav-crypto-aodv/build/src/energy/CMakeFiles/uav_energy.dir/DependInfo.cmake "--color="
+gmake[3]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+/usr/bin/gmake  -f src/energy/CMakeFiles/uav_energy.dir/build.make src/energy/CMakeFiles/uav_energy.dir/build
+gmake[3]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+[ 61%] Building CXX object src/energy/CMakeFiles/uav_energy.dir/energy_helper.cc.o
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/energy && /usr/bin/c++  -I/mnt/e/minor-aodv/uav-crypto-aodv/src -I/home/rky_cse/ns-3.46/build/include -I/mnt/e/minor-aodv/uav-crypto-aodv/src/energy -isystem /home/rky_cse/ns-3.46 -O3 -DNDEBUG -std=c++20 -fPIC -MD -MT src/energy/CMakeFiles/uav_energy.dir/energy_helper.cc.o -MF CMakeFiles/uav_energy.dir/energy_helper.cc.o.d -o CMakeFiles/uav_energy.dir/energy_helper.cc.o -c /mnt/e/minor-aodv/uav-crypto-aodv/src/energy/energy_helper.cc
+[ 69%] Linking CXX static library ../../lib/libuav_energy.a
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/energy && /usr/bin/cmake -P CMakeFiles/uav_energy.dir/cmake_clean_target.cmake
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/energy && /usr/bin/cmake -E cmake_link_script CMakeFiles/uav_energy.dir/link.txt --verbose=1
+/usr/bin/ar qc ../../lib/libuav_energy.a CMakeFiles/uav_energy.dir/energy_helper.cc.o
+/usr/bin/ranlib ../../lib/libuav_energy.a
+gmake[3]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+[ 69%] Built target uav_energy
+/usr/bin/gmake  -f src/auth/CMakeFiles/auth_protocol.dir/build.make src/auth/CMakeFiles/auth_protocol.dir/depend
+gmake[3]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /mnt/e/minor-aodv/uav-crypto-aodv /mnt/e/minor-aodv/uav-crypto-aodv/src/auth /mnt/e/minor-aodv/uav-crypto-aodv/build /mnt/e/minor-aodv/uav-crypto-aodv/build/src/auth /mnt/e/minor-aodv/uav-crypto-aodv/build/src/auth/CMakeFiles/auth_protocol.dir/DependInfo.cmake "--color="
+gmake[3]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+/usr/bin/gmake  -f src/auth/CMakeFiles/auth_protocol.dir/build.make src/auth/CMakeFiles/auth_protocol.dir/build
+gmake[3]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+[ 76%] Building CXX object src/auth/CMakeFiles/auth_protocol.dir/auth_protocol.cc.o
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/auth && /usr/bin/c++  -I/mnt/e/minor-aodv/uav-crypto-aodv/src -I/home/rky_cse/ns-3.46/build/include -I/mnt/e/minor-aodv/uav-crypto-aodv/src/auth -I/mnt/e/minor-aodv/uav-crypto-aodv/src/crypto -O3 -DNDEBUG -std=c++20 -fPIC -MD -MT src/auth/CMakeFiles/auth_protocol.dir/auth_protocol.cc.o -MF CMakeFiles/auth_protocol.dir/auth_protocol.cc.o.d -o CMakeFiles/auth_protocol.dir/auth_protocol.cc.o -c /mnt/e/minor-aodv/uav-crypto-aodv/src/auth/auth_protocol.cc
+[ 84%] Linking CXX static library libauth_protocol.a
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/auth && /usr/bin/cmake -P CMakeFiles/auth_protocol.dir/cmake_clean_target.cmake
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/auth && /usr/bin/cmake -E cmake_link_script CMakeFiles/auth_protocol.dir/link.txt --verbose=1
+/usr/bin/ar qc libauth_protocol.a CMakeFiles/auth_protocol.dir/auth_protocol.cc.o
+/usr/bin/ranlib libauth_protocol.a
+gmake[3]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+[ 84%] Built target auth_protocol
+/usr/bin/gmake  -f src/main/CMakeFiles/scenario_auth_to_bs.dir/build.make src/main/CMakeFiles/scenario_auth_to_bs.dir/depend
+gmake[3]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /mnt/e/minor-aodv/uav-crypto-aodv /mnt/e/minor-aodv/uav-crypto-aodv/src/main /mnt/e/minor-aodv/uav-crypto-aodv/build /mnt/e/minor-aodv/uav-crypto-aodv/build/src/main /mnt/e/minor-aodv/uav-crypto-aodv/build/src/main/CMakeFiles/scenario_auth_to_bs.dir/DependInfo.cmake "--color="
+gmake[3]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+/usr/bin/gmake  -f src/main/CMakeFiles/scenario_auth_to_bs.dir/build.make src/main/CMakeFiles/scenario_auth_to_bs.dir/build
+gmake[3]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+[ 92%] Building CXX object src/main/CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/main && /usr/bin/c++  -I/mnt/e/minor-aodv/uav-crypto-aodv/src -I/home/rky_cse/ns-3.46/build/include -I/mnt/e/minor-aodv/uav-crypto-aodv/src/main -I/mnt/e/minor-aodv/uav-crypto-aodv/src/main/.. -I/mnt/e/minor-aodv/uav-crypto-aodv/src/energy -I/mnt/e/minor-aodv/uav-crypto-aodv/src/metrics -I/mnt/e/minor-aodv/uav-crypto-aodv/src/aodv_integration -I/mnt/e/minor-aodv/uav-crypto-aodv/src/crypto -I/mnt/e/minor-aodv/uav-crypto-aodv/src/auth -isystem /home/rky_cse/ns-3.46 -O3 -DNDEBUG -std=c++20 -fPIE -MD -MT src/main/CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o -MF CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o.d -o CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o -c /mnt/e/minor-aodv/uav-crypto-aodv/src/main/scenario_auth_to_bs.cc
+[100%] Linking CXX executable scenario_auth_to_bs
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/main && /usr/bin/cmake -E cmake_link_script CMakeFiles/scenario_auth_to_bs.dir/link.txt --verbose=1
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o -o scenario_auth_to_bs  -Wl,-rpath,/home/rky_cse/ns-3.46/build/lib: ../../lib/libuav_energy.a ../metrics/libuav_metrics.a ../aodv_integration/libuav_aodv_ext.a ../crypto/libcrypto_backends.a ../auth/libauth_protocol.a /home/rky_cse/ns-3.46/build/lib/libns3.46-antenna-default.so -lsodium ../crypto/libcrypto_backends.a -lsodium 
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: warning: relocation against `_ZTIN3ns317PositionAllocatorE' in read-only section `.text.startup'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `ns3::MakeEvent<main::{lambda()#1}>(main::{lambda()#1})::EventImplFunctional::~EventImplFunctional()':
+scenario_auth_to_bs.cc:(.text+0x810): undefined reference to `ns3::EventImpl::~EventImpl()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `PacketToVec(ns3::Ptr<ns3::Packet>)':
+scenario_auth_to_bs.cc:(.text+0xc26): undefined reference to `ns3::Packet::CopyData(unsigned char*, unsigned int) const'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `std::_Function_handler<void (std::vector<unsigned char, std::allocator<unsigned char> > const&), main::{lambda(auth::AuthRequest const&)#1}::operator()(auth::AuthRequest const&) const::{lambda(std::vector<unsigned char, std::allocator<unsigned char> > const&)#1}>::_M_invoke(std::_Any_data const&, std::vector<unsigned char, std::allocator<unsigned char> > const&)':
+scenario_auth_to_bs.cc:(.text+0xcd3): undefined reference to `ns3::Packet::Packet(unsigned char const*, unsigned int)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0xce7): undefined reference to `ns3::Ipv4InterfaceContainer::GetAddress(unsigned int, unsigned int) const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0xd05): undefined reference to `ns3::InetSocketAddress::InetSocketAddress(ns3::Ipv4Address, unsigned short)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0xd2b): undefined reference to `ns3::InetSocketAddress::operator ns3::Address() const'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `std::_Function_handler<void (std::vector<unsigned char, std::allocator<unsigned char> > const&), main::{lambda(std::vector<unsigned char, std::allocator<unsigned char> > const&)#1}>::_M_invoke(std::_Any_data const&, std::vector<unsigned char, std::allocator<unsigned char> > const&)':
+scenario_auth_to_bs.cc:(.text+0xde3): undefined reference to `ns3::Packet::Packet(unsigned char const*, unsigned int)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0xdf5): undefined reference to `ns3::Ipv4InterfaceContainer::GetAddress(unsigned int, unsigned int) const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0xe0a): undefined reference to `ns3::InetSocketAddress::InetSocketAddress(ns3::Ipv4Address, unsigned short)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0xe35): undefined reference to `ns3::InetSocketAddress::operator ns3::Address() const'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `std::_Function_handler<void (ns3::Ptr<ns3::Socket>), ns3::Callback<void, ns3::Ptr<ns3::Socket> >::Callback<main::{lambda(ns3::Ptr<ns3::Socket>)#2}, , 0>(main::{lambda(ns3::Ptr<ns3::Socket>)#2})::{lambda((auto:1&&)...)#1}>::_M_invoke(std::_Any_data const&, ns3::Ptr<ns3::Socket>&&)':
+scenario_auth_to_bs.cc:(.text+0xf21): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `std::_Function_handler<void (ns3::Ptr<ns3::Socket>), main::{lambda(ns3::Ptr<ns3::Socket>)#2}>::_M_invoke(std::_Any_data const&, ns3::Ptr<ns3::Socket>&&)':
+scenario_auth_to_bs.cc:(.text+0xfc2): undefined reference to `ns3::Address::Address()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0xfd7): undefined reference to `ns3::Socket::RecvFrom(ns3::Address&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0x1054): undefined reference to `ns3::Socket::RecvFrom(ns3::Address&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0x10c7): undefined reference to `ns3::ByteTagList::~ByteTagList()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0x10d0): undefined reference to `ns3::Buffer::~Buffer()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0x1141): undefined reference to `ns3::PacketMetadata::Recycle(ns3::PacketMetadata::Data*)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0x1164): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0x1174): undefined reference to `ns3::NixVector::~NixVector()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `std::_Function_handler<void (ns3::Ptr<ns3::Socket>), main::{lambda(ns3::Ptr<ns3::Socket>)#1}>::_M_invoke(std::_Any_data const&, ns3::Ptr<ns3::Socket>&&)':
+scenario_auth_to_bs.cc:(.text+0x1213): undefined reference to `ns3::Address::Address()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0x1228): undefined reference to `ns3::Socket::RecvFrom(ns3::Address&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0x12a5): undefined reference to `ns3::Socket::RecvFrom(ns3::Address&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0x1318): undefined reference to `ns3::ByteTagList::~ByteTagList()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0x1321): undefined reference to `ns3::Buffer::~Buffer()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0x13a1): undefined reference to `ns3::PacketMetadata::Recycle(ns3::PacketMetadata::Data*)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0x13c4): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text+0x13d4): undefined reference to `ns3::NixVector::~NixVector()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `std::_Function_handler<void (ns3::Ptr<ns3::Socket>), ns3::Callback<void, ns3::Ptr<ns3::Socket> >::Callback<main::{lambda(ns3::Ptr<ns3::Socket>)#1}, , 0>(main::{lambda(ns3::Ptr<ns3::Socket>)#1})::{lambda((auto:1&&)...)#1}>::_M_invoke(std::_Any_data const&, ns3::Ptr<ns3::Socket>&&)':
+scenario_auth_to_bs.cc:(.text+0x1491): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `ns3::MakeEvent<main::{lambda()#1}>(main::{lambda()#1})::EventImplFunctional::~EventImplFunctional()':
+scenario_auth_to_bs.cc:(.text+0x7c1): undefined reference to `ns3::EventImpl::~EventImpl()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `ns3::CommandLine::UserItem<unsigned int>::~UserItem()':
+scenario_auth_to_bs.cc:(.text._ZN3ns311CommandLine8UserItemIjED2Ev[_ZN3ns311CommandLine8UserItemIjED5Ev]+0x31): undefined reference to `ns3::CommandLine::Item::~Item()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `ns3::CommandLine::UserItem<double>::~UserItem()':
+scenario_auth_to_bs.cc:(.text._ZN3ns311CommandLine8UserItemIdED2Ev[_ZN3ns311CommandLine8UserItemIdED5Ev]+0x31): undefined reference to `ns3::CommandLine::Item::~Item()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `ns3::CommandLine::UserItem<unsigned int>::~UserItem()':
+scenario_auth_to_bs.cc:(.text._ZN3ns311CommandLine8UserItemIjED0Ev[_ZN3ns311CommandLine8UserItemIjED5Ev]+0x30): undefined reference to `ns3::CommandLine::Item::~Item()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `ns3::CommandLine::UserItem<double>::~UserItem()':
+scenario_auth_to_bs.cc:(.text._ZN3ns311CommandLine8UserItemIdED0Ev[_ZN3ns311CommandLine8UserItemIdED5Ev]+0x30): undefined reference to `ns3::CommandLine::Item::~Item()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `main.cold':
+scenario_auth_to_bs.cc:(.text.unlikely+0x331): undefined reference to `ns3::EventImpl::~EventImpl()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x376): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x402): undefined reference to `ns3::InternetStackHelper::~InternetStackHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x426): undefined reference to `ns3::WifiMacHelper::~WifiMacHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x432): undefined reference to `ns3::WifiHelper::~WifiHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x451): undefined reference to `vtable for ns3::YansWifiPhyHelper'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x482): undefined reference to `ns3::WifiPhyHelper::~WifiPhyHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x49c): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x4b3): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x4d9): undefined reference to `vtable for ns3::DoubleValue'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x4e8): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x4fb): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x50e): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x51d): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x52b): undefined reference to `vtable for ns3::UintegerValue'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x537): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x53e): undefined reference to `vtable for ns3::StringValue'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x55d): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x575): undefined reference to `ns3::MobilityHelper::~MobilityHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x589): undefined reference to `ns3::CommandLine::~CommandLine()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x5cc): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x5d6): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x5ea): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x9c7): undefined reference to `vtable for ns3::AodvHelper'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.unlikely+0x9e2): undefined reference to `ns3::Ipv4RoutingHelper::~Ipv4RoutingHelper()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `ns3::Time::FromDouble(double, ns3::Time::Unit)':
+scenario_auth_to_bs.cc:(.text._ZN3ns34Time10FromDoubleEdNS0_4UnitE[_ZN3ns34Time10FromDoubleEdNS0_4UnitE]+0x3c): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text._ZN3ns34Time10FromDoubleEdNS0_4UnitE[_ZN3ns34Time10FromDoubleEdNS0_4UnitE]+0x158): undefined reference to `ns3::int64x64_t::Mul(ns3::int64x64_t const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text._ZN3ns34Time10FromDoubleEdNS0_4UnitE[_ZN3ns34Time10FromDoubleEdNS0_4UnitE]+0x1ab): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text._ZN3ns34Time10FromDoubleEdNS0_4UnitE[_ZN3ns34Time10FromDoubleEdNS0_4UnitE]+0x1bb): undefined reference to `ns3::Time::Mark(ns3::Time*)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text._ZN3ns34Time10FromDoubleEdNS0_4UnitE[_ZN3ns34Time10FromDoubleEdNS0_4UnitE]+0x2c4): undefined reference to `ns3::int64x64_t::MulByInvert(ns3::int64x64_t const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text._ZN3ns34Time10FromDoubleEdNS0_4UnitE[_ZN3ns34Time10FromDoubleEdNS0_4UnitE]+0x2e8): undefined reference to `ns3::Time::SetDefaultNsResolution()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `ns3::Ptr<ns3::Packet>::~Ptr()':
+scenario_auth_to_bs.cc:(.text._ZN3ns33PtrINS_6PacketEED2Ev[_ZN3ns33PtrINS_6PacketEED5Ev]+0x7b): undefined reference to `ns3::ByteTagList::~ByteTagList()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text._ZN3ns33PtrINS_6PacketEED2Ev[_ZN3ns33PtrINS_6PacketEED5Ev]+0x84): undefined reference to `ns3::Buffer::~Buffer()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text._ZN3ns33PtrINS_6PacketEED2Ev[_ZN3ns33PtrINS_6PacketEED5Ev]+0xb1): undefined reference to `ns3::PacketMetadata::Recycle(ns3::PacketMetadata::Data*)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text._ZN3ns33PtrINS_6PacketEED2Ev[_ZN3ns33PtrINS_6PacketEED5Ev]+0xc4): undefined reference to `ns3::NixVector::~NixVector()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `std::vector<ns3::Ptr<ns3::Node>, std::allocator<ns3::Ptr<ns3::Node> > >::~vector()':
+scenario_auth_to_bs.cc:(.text._ZNSt6vectorIN3ns33PtrINS0_4NodeEEESaIS3_EED2Ev[_ZNSt6vectorIN3ns33PtrINS0_4NodeEEESaIS3_EED5Ev]+0x38): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `ns3::Ptr<ns3::YansWifiChannel>::~Ptr()':
+scenario_auth_to_bs.cc:(.text._ZN3ns33PtrINS_15YansWifiChannelEED2Ev[_ZN3ns33PtrINS_15YansWifiChannelEED5Ev]+0x1d): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `std::vector<ns3::Ptr<ns3::NetDevice>, std::allocator<ns3::Ptr<ns3::NetDevice> > >::~vector()':
+scenario_auth_to_bs.cc:(.text._ZNSt6vectorIN3ns33PtrINS0_9NetDeviceEEESaIS3_EED2Ev[_ZNSt6vectorIN3ns33PtrINS0_9NetDeviceEEESaIS3_EED5Ev]+0x38): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `std::vector<std::pair<ns3::Ptr<ns3::Ipv4>, unsigned int>, std::allocator<std::pair<ns3::Ptr<ns3::Ipv4>, unsigned int> > >::~vector()':
+scenario_auth_to_bs.cc:(.text._ZNSt6vectorISt4pairIN3ns33PtrINS1_4Ipv4EEEjESaIS5_EED2Ev[_ZNSt6vectorISt4pairIN3ns33PtrINS1_4Ipv4EEEjESaIS5_EED5Ev]+0x38): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `ns3::Ptr<ns3::Node>::~Ptr()':
+scenario_auth_to_bs.cc:(.text._ZN3ns33PtrINS_4NodeEED2Ev[_ZN3ns33PtrINS_4NodeEED5Ev]+0x1d): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o:scenario_auth_to_bs.cc:(.text._ZN3ns33PtrINS_6energy17BasicEnergySourceEED2Ev[_ZN3ns33PtrINS_6energy17BasicEnergySourceEED5Ev]+0x1d): more undefined references to `ns3::Object::DoDelete()' follow
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `ns3::ObjectFactory::ObjectFactory<char const (&) [5], ns3::DoubleValue, char const (&) [5], ns3::DoubleValue, char const (&) [7], ns3::DoubleValue, char const (&) [7], ns3::DoubleValue, char const (&) [10], ns3::UintegerValue, char const (&) [11], ns3::StringValue>(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const (&) [5], ns3::DoubleValue&&, char const (&) [5], ns3::DoubleValue&&, char const (&) [7], ns3::DoubleValue&&, char const (&) [7], ns3::DoubleValue&&, char const (&) [10], ns3::UintegerValue&&, char const (&) [11], ns3::StringValue&&)':
+scenario_auth_to_bs.cc:(.text._ZN3ns313ObjectFactoryC2IJRA5_KcNS_11DoubleValueES4_S5_RA7_S2_S5_S7_S5_RA10_S2_NS_13UintegerValueERA11_S2_NS_11StringValueEEEERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpOT_[_ZN3ns313ObjectFactoryC5IJRA5_KcNS_11DoubleValueES4_S5_RA7_S2_S5_S7_S5_RA10_S2_NS_13UintegerValueERA11_S2_NS_11StringValueEEEERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpOT_]+0xbf): undefined reference to `ns3::AttributeConstructionList::AttributeConstructionList()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text._ZN3ns313ObjectFactoryC2IJRA5_KcNS_11DoubleValueES4_S5_RA7_S2_S5_S7_S5_RA10_S2_NS_13UintegerValueERA11_S2_NS_11StringValueEEEERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpOT_[_ZN3ns313ObjectFactoryC5IJRA5_KcNS_11DoubleValueES4_S5_RA7_S2_S5_S7_S5_RA10_S2_NS_13UintegerValueERA11_S2_NS_11StringValueEEEERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpOT_]+0x115): undefined reference to `ns3::ObjectFactory::SetTypeId(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text._ZN3ns313ObjectFactoryC2IJRA5_KcNS_11DoubleValueES4_S5_RA7_S2_S5_S7_S5_RA10_S2_NS_13UintegerValueERA11_S2_NS_11StringValueEEEERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpOT_[_ZN3ns313ObjectFactoryC5IJRA5_KcNS_11DoubleValueES4_S5_RA7_S2_S5_S7_S5_RA10_S2_NS_13UintegerValueERA11_S2_NS_11StringValueEEEERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpOT_]+0x18b): undefined reference to `ns3::ObjectFactory::DoSet(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, ns3::AttributeValue const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text._ZN3ns313ObjectFactoryC2IJRA5_KcNS_11DoubleValueES4_S5_RA7_S2_S5_S7_S5_RA10_S2_NS_13UintegerValueERA11_S2_NS_11StringValueEEEERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpOT_[_ZN3ns313ObjectFactoryC5IJRA5_KcNS_11DoubleValueES4_S5_RA7_S2_S5_S7_S5_RA10_S2_NS_13UintegerValueERA11_S2_NS_11StringValueEEEERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpOT_]+0x1f6): undefined reference to `ns3::ObjectFactory::DoSet(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, ns3::AttributeValue const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text._ZN3ns313ObjectFactoryC2IJRA5_KcNS_11DoubleValueES4_S5_RA7_S2_S5_S7_S5_RA10_S2_NS_13UintegerValueERA11_S2_NS_11StringValueEEEERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpOT_[_ZN3ns313ObjectFactoryC5IJRA5_KcNS_11DoubleValueES4_S5_RA7_S2_S5_S7_S5_RA10_S2_NS_13UintegerValueERA11_S2_NS_11StringValueEEEERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpOT_]+0x25b): undefined reference to `ns3::ObjectFactory::DoSet(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, ns3::AttributeValue const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text._ZN3ns313ObjectFactoryC2IJRA5_KcNS_11DoubleValueES4_S5_RA7_S2_S5_S7_S5_RA10_S2_NS_13UintegerValueERA11_S2_NS_11StringValueEEEERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpOT_[_ZN3ns313ObjectFactoryC5IJRA5_KcNS_11DoubleValueES4_S5_RA7_S2_S5_S7_S5_RA10_S2_NS_13UintegerValueERA11_S2_NS_11StringValueEEEERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpOT_]+0x2c1): undefined reference to `ns3::ObjectFactory::DoSet(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, ns3::AttributeValue const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text._ZN3ns313ObjectFactoryC2IJRA5_KcNS_11DoubleValueES4_S5_RA7_S2_S5_S7_S5_RA10_S2_NS_13UintegerValueERA11_S2_NS_11StringValueEEEERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpOT_[_ZN3ns313ObjectFactoryC5IJRA5_KcNS_11DoubleValueES4_S5_RA7_S2_S5_S7_S5_RA10_S2_NS_13UintegerValueERA11_S2_NS_11StringValueEEEERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpOT_]+0x32c): undefined reference to `ns3::ObjectFactory::DoSet(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, ns3::AttributeValue const&)'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o:scenario_auth_to_bs.cc:(.text._ZN3ns313ObjectFactoryC2IJRA5_KcNS_11DoubleValueES4_S5_RA7_S2_S5_S7_S5_RA10_S2_NS_13UintegerValueERA11_S2_NS_11StringValueEEEERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpOT_[_ZN3ns313ObjectFactoryC5IJRA5_KcNS_11DoubleValueES4_S5_RA7_S2_S5_S7_S5_RA10_S2_NS_13UintegerValueERA11_S2_NS_11StringValueEEEERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEDpOT_]+0x385): more undefined references to `ns3::ObjectFactory::DoSet(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, ns3::AttributeValue const&)' follow
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `ns3::CallbackImpl<void, ns3::Ptr<ns3::Socket> >::DoGetTypeid[abi:cxx11]()':
+scenario_auth_to_bs.cc:(.text._ZN3ns312CallbackImplIvJNS_3PtrINS_6SocketEEEEE11DoGetTypeidB5cxx11Ev[_ZN3ns312CallbackImplIvJNS_3PtrINS_6SocketEEEEE11DoGetTypeidB5cxx11Ev]+0x7e1): undefined reference to `ns3::Demangle(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text._ZN3ns312CallbackImplIvJNS_3PtrINS_6SocketEEEEE11DoGetTypeidB5cxx11Ev[_ZN3ns312CallbackImplIvJNS_3PtrINS_6SocketEEEEE11DoGetTypeidB5cxx11Ev]+0x8ed): undefined reference to `ns3::Demangle(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `_GLOBAL__sub_I_main':
+scenario_auth_to_bs.cc:(.text.startup+0x2c): undefined reference to `ns3::Time::StaticInit()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x390): undefined reference to `ns3::LogComponent::LogComponent(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, ns3::LogLevel)'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o: in function `main':
+scenario_auth_to_bs.cc:(.text.startup+0x4b2): undefined reference to `ns3::LogComponentEnable(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, ns3::LogLevel)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x4e8): undefined reference to `ns3::CommandLine::CommandLine()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x589): undefined reference to `ns3::CommandLine::Parse(int, char**)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x598): undefined reference to `ns3::NodeContainer::NodeContainer()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x5a6): undefined reference to `ns3::NodeContainer::Create(unsigned int)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x5bc): undefined reference to `ns3::MobilityHelper::MobilityHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x5e7): undefined reference to `ns3::StringValue::StringValue(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x616): undefined reference to `ns3::UintegerValue::UintegerValue(unsigned long const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x644): undefined reference to `ns3::DoubleValue::DoubleValue(double const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x676): undefined reference to `ns3::DoubleValue::DoubleValue(double const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x6a5): undefined reference to `ns3::DoubleValue::DoubleValue(double const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x6d0): undefined reference to `ns3::DoubleValue::DoubleValue(double const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x764): undefined reference to `ns3::ObjectFactory::Create() const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x78c): undefined reference to `typeinfo for ns3::PositionAllocator'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x793): undefined reference to `typeinfo for ns3::Object'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x811): undefined reference to `vtable for ns3::DoubleValue'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x820): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x833): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x846): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x855): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x863): undefined reference to `vtable for ns3::UintegerValue'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x86f): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x876): undefined reference to `vtable for ns3::StringValue'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x89f): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x8fb): undefined reference to `ns3::ObjectFactory::SetTypeId(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x934): undefined reference to `ns3::MobilityHelper::Install(ns3::NodeContainer) const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x948): undefined reference to `ns3::YansWifiPhyHelper::YansWifiPhyHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x95e): undefined reference to `ns3::YansWifiChannelHelper::Default()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x96d): undefined reference to `ns3::YansWifiChannelHelper::Create() const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x97c): undefined reference to `ns3::YansWifiPhyHelper::SetChannel(ns3::Ptr<ns3::YansWifiChannel>)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x990): undefined reference to `ns3::WifiHelper::WifiHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x998): undefined reference to `ns3::WifiMacHelper::WifiMacHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x9e4): undefined reference to `ns3::ObjectFactory::SetTypeId(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xa31): undefined reference to `ns3::WifiHelper::Install(ns3::WifiPhyHelper const&, ns3::WifiMacHelper const&, ns3::NodeContainer) const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xa50): undefined reference to `ns3::AodvHelper::AodvHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xa62): undefined reference to `vtable for ns3::AodvHelper'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xa7d): undefined reference to `ns3::Ipv4RoutingHelper::~Ipv4RoutingHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xa97): undefined reference to `ns3::Ipv4AddressHelper::Ipv4AddressHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xaa6): undefined reference to `ns3::Ipv4Address::Ipv4Address(char const*)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xab9): undefined reference to `ns3::Ipv4Mask::Ipv4Mask(char const*)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xacc): undefined reference to `ns3::Ipv4Address::Ipv4Address(char const*)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xae8): undefined reference to `ns3::Ipv4AddressHelper::SetBase(ns3::Ipv4Address, ns3::Ipv4Mask, ns3::Ipv4Address)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xafa): undefined reference to `ns3::Ipv4AddressHelper::Assign(ns3::NetDeviceContainer const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xb0f): undefined reference to `ns3::NodeContainer::GetN() const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xb20): undefined reference to `ns3::NodeContainer::Get(unsigned int) const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xb5f): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xb88): undefined reference to `typeinfo for ns3::energy::BasicEnergySource'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xbae): undefined reference to `ns3::NodeContainer::GetN() const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xbc9): undefined reference to `ns3::NodeContainer::Get(unsigned int) const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xbf4): undefined reference to `typeinfo for ns3::Object'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xc8f): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xcab): undefined reference to `ns3::energy::BasicEnergySource::GetTypeId()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xcbd): undefined reference to `ns3::Object::DoGetObject(ns3::TypeId) const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xd11): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xd21): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xd31): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xd85): undefined reference to `ns3::NodeContainer::GetN() const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xdce): undefined reference to `ns3::NodeContainer::GetN() const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0xf04): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1117): undefined reference to `ns3::NodeContainer::GetN() const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1146): undefined reference to `ns3::Simulator::Stop(ns3::Time const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1163): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1170): undefined reference to `ns3::Simulator::Run()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1191): undefined reference to `ns3::Simulator::Destroy()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x11e7): undefined reference to `ns3::InternetStackHelper::~InternetStackHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x120b): undefined reference to `ns3::WifiMacHelper::~WifiMacHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1217): undefined reference to `ns3::WifiHelper::~WifiHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1236): undefined reference to `vtable for ns3::YansWifiPhyHelper'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1267): undefined reference to `ns3::WifiPhyHelper::~WifiPhyHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1273): undefined reference to `ns3::MobilityHelper::~MobilityHelper()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1287): undefined reference to `ns3::CommandLine::~CommandLine()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x12ba): undefined reference to `ns3::PositionAllocator::GetTypeId()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x12d0): undefined reference to `ns3::Object::DoGetObject(ns3::TypeId) const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x12f4): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x130a): undefined reference to `ns3::NodeContainer::GetN() const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x13b1): undefined reference to `ns3::Ipv4Address::GetAny()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x13c2): undefined reference to `ns3::InetSocketAddress::InetSocketAddress(ns3::Ipv4Address, unsigned short)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x13d1): undefined reference to `ns3::InetSocketAddress::operator ns3::Address() const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x13e9): undefined reference to `ns3::NodeContainer::GetN() const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1400): undefined reference to `ns3::UdpSocketFactory::GetTypeId()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1414): undefined reference to `ns3::NodeContainer::Get(unsigned int) const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1422): undefined reference to `ns3::Socket::CreateSocket(ns3::Ptr<ns3::Node>, ns3::TypeId)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1479): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1489): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1493): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x172b): undefined reference to `ns3::Socket::SetRecvCallback(ns3::Callback<void, ns3::Ptr<ns3::Socket> >)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1776): undefined reference to `ns3::NodeContainer::GetN() const'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1cc5): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1cd2): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1cdc): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1d63): undefined reference to `ns3::Socket::SetRecvCallback(ns3::Callback<void, ns3::Ptr<ns3::Socket> >)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x1f83): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x21c2): undefined reference to `ns3::EventImpl::EventImpl()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x22b7): undefined reference to `ns3::Simulator::DoSchedule(ns3::Time const&, ns3::EventImpl*)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x2306): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x23c6): undefined reference to `ns3::int64x64_t::MulByInvert(ns3::int64x64_t const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x242a): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x2543): undefined reference to `ns3::Time::Mark(ns3::Time*)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x25c0): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x25f2): undefined reference to `ns3::int64x64_t::Mul(ns3::int64x64_t const&)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x2603): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x265c): undefined reference to `ns3::Time::SetDefaultNsResolution()'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x2886): undefined reference to `vtable for ns3::DoubleValue'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x28a8): undefined reference to `vtable for ns3::DoubleValue'
+/usr/bin/ld: scenario_auth_to_bs.cc:(.text.startup+0x2a32): undefined reference to `vtable for ns3::DoubleValue'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o:(.data.rel.ro._ZTIN3ns311CommandLine8UserItemIjEE[_ZTIN3ns311CommandLine8UserItemIjEE]+0x10): undefined reference to `typeinfo for ns3::CommandLine::Item'
+/usr/bin/ld: CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o:(.data.rel.ro._ZTIN3ns311CommandLine8UserItemIdEE[_ZTIN3ns311CommandLine8UserItemIdEE]+0x10): undefined reference to `typeinfo for ns3::CommandLine::Item'
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o): in function `ns3::MakeEvent<uav::EnergyHelper::ApplyTemporaryDeviceEnergyDrain(uav::EnergyHelper::EnergyStats const&, double)::{lambda()#1}>(uav::EnergyHelper::ApplyTemporaryDeviceEnergyDrain(uav::EnergyHelper::EnergyStats const&, double)::{lambda()#1})::EventImplFunctional::~EventImplFunctional()':
+energy_helper.cc:(.text+0xb1): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o): in function `ns3::MakeEvent<uav::EnergyHelper::ApplyTemporaryDeviceEnergyDrain(uav::EnergyHelper::EnergyStats const&, double)::{lambda()#1}>(uav::EnergyHelper::ApplyTemporaryDeviceEnergyDrain(uav::EnergyHelper::EnergyStats const&, double)::{lambda()#1})::EventImplFunctional::~EventImplFunctional()':
+energy_helper.cc:(.text+0xe5): undefined reference to `ns3::EventImpl::~EventImpl()'
+/usr/bin/ld: energy_helper.cc:(.text+0x101): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o): in function `uav::EnergyHelper::GetRemainingEnergy(ns3::Ptr<ns3::Node>)':
+energy_helper.cc:(.text+0x3ac): undefined reference to `ns3::Node::GetId() const'
+/usr/bin/ld: energy_helper.cc:(.text+0x441): undefined reference to `typeinfo for ns3::energy::BasicEnergySource'
+/usr/bin/ld: energy_helper.cc:(.text+0x448): undefined reference to `typeinfo for ns3::Object'
+/usr/bin/ld: energy_helper.cc:(.text+0x481): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0x4e9): undefined reference to `ns3::energy::BasicEnergySource::GetTypeId()'
+/usr/bin/ld: energy_helper.cc:(.text+0x4f9): undefined reference to `ns3::Object::DoGetObject(ns3::TypeId) const'
+/usr/bin/ld: energy_helper.cc:(.text+0x51b): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o): in function `uav::EnergyHelper::GetTotalEnergyConsumed(ns3::Ptr<ns3::Node>)':
+energy_helper.cc:(.text+0x58e): undefined reference to `ns3::Node::GetId() const'
+/usr/bin/ld: energy_helper.cc:(.text+0x62e): undefined reference to `typeinfo for ns3::energy::BasicEnergySource'
+/usr/bin/ld: energy_helper.cc:(.text+0x635): undefined reference to `typeinfo for ns3::Object'
+/usr/bin/ld: energy_helper.cc:(.text+0x741): undefined reference to `ns3::energy::BasicEnergySource::GetTypeId()'
+/usr/bin/ld: energy_helper.cc:(.text+0x751): undefined reference to `ns3::Object::DoGetObject(ns3::TypeId) const'
+/usr/bin/ld: energy_helper.cc:(.text+0x773): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0x786): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o): in function `uav::EnergyHelper::ApplyTemporaryDeviceEnergyDrain(uav::EnergyHelper::EnergyStats const&, double)':
+energy_helper.cc:(.text+0x82b): undefined reference to `ns3::energy::DeviceEnergyModel::GetCurrentA() const'
+/usr/bin/ld: energy_helper.cc:(.text+0x848): undefined reference to `ns3::energy::SimpleDeviceEnergyModel::SetCurrentA(double)'
+/usr/bin/ld: energy_helper.cc:(.text+0x8c3): undefined reference to `ns3::int64x64_t::MulByInvert(ns3::int64x64_t const&)'
+/usr/bin/ld: energy_helper.cc:(.text+0x912): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: energy_helper.cc:(.text+0x967): undefined reference to `ns3::EventImpl::EventImpl()'
+/usr/bin/ld: energy_helper.cc:(.text+0x99d): undefined reference to `ns3::Simulator::DoSchedule(ns3::Time const&, ns3::EventImpl*)'
+/usr/bin/ld: energy_helper.cc:(.text+0x9f5): undefined reference to `ns3::EventImpl::~EventImpl()'
+/usr/bin/ld: energy_helper.cc:(.text+0xa07): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: energy_helper.cc:(.text+0xa1e): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0xa60): undefined reference to `ns3::int64x64_t::Mul(ns3::int64x64_t const&)'
+/usr/bin/ld: energy_helper.cc:(.text+0xa71): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: energy_helper.cc:(.text+0xa7d): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: energy_helper.cc:(.text+0xab1): undefined reference to `ns3::EventImpl::EventImpl()'
+/usr/bin/ld: energy_helper.cc:(.text+0xadd): undefined reference to `ns3::Simulator::DoSchedule(ns3::Time const&, ns3::EventImpl*)'
+/usr/bin/ld: energy_helper.cc:(.text+0xaf0): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: energy_helper.cc:(.text+0xb0c): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0xb1c): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0xb2e): undefined reference to `ns3::Time::Mark(ns3::Time*)'
+/usr/bin/ld: energy_helper.cc:(.text+0xb51): undefined reference to `ns3::Time::SetDefaultNsResolution()'
+/usr/bin/ld: energy_helper.cc:(.text+0xb71): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o): in function `uav::EnergyHelper::RecordCpuEnergy(ns3::Ptr<ns3::Node>, double, bool)':
+energy_helper.cc:(.text+0xc0c): undefined reference to `ns3::Node::GetId() const'
+/usr/bin/ld: energy_helper.cc:(.text+0xdab): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0xdc8): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0xe02): undefined reference to `typeinfo for ns3::energy::BasicEnergySource'
+/usr/bin/ld: energy_helper.cc:(.text+0xe09): undefined reference to `typeinfo for ns3::Object'
+/usr/bin/ld: energy_helper.cc:(.text+0xe3b): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0xea1): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0xeb1): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0xfe7): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0x1003): undefined reference to `ns3::energy::BasicEnergySource::GetTypeId()'
+/usr/bin/ld: energy_helper.cc:(.text+0x1013): undefined reference to `ns3::Object::DoGetObject(ns3::TypeId) const'
+/usr/bin/ld: energy_helper.cc:(.text+0x1041): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0x10e9): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0x10f8): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0x1102): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0x1142): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o):energy_helper.cc:(.text+0x1166): more undefined references to `ns3::Object::DoDelete()' follow
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o): in function `uav::EnergyHelper::Install(ns3::Ptr<ns3::Node>, double, double, double, double)':
+energy_helper.cc:(.text+0x1247): undefined reference to `ns3::Node::GetId() const'
+/usr/bin/ld: energy_helper.cc:(.text+0x1253): undefined reference to `ns3::BasicEnergySourceHelper::BasicEnergySourceHelper()'
+/usr/bin/ld: energy_helper.cc:(.text+0x1260): undefined reference to `ns3::DoubleValue::DoubleValue(double const&)'
+/usr/bin/ld: energy_helper.cc:(.text+0x12cb): undefined reference to `ns3::BasicEnergySourceHelper::Set(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, ns3::AttributeValue const&)'
+/usr/bin/ld: energy_helper.cc:(.text+0x12f0): undefined reference to `vtable for ns3::DoubleValue'
+/usr/bin/ld: energy_helper.cc:(.text+0x1304): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: energy_helper.cc:(.text+0x1331): undefined reference to `ns3::EnergySourceHelper::Install(ns3::Ptr<ns3::Node>) const'
+/usr/bin/ld: energy_helper.cc:(.text+0x1356): undefined reference to `ns3::energy::EnergySourceContainer::GetN() const'
+/usr/bin/ld: energy_helper.cc:(.text+0x1379): undefined reference to `typeinfo for ns3::energy::BasicEnergySource'
+/usr/bin/ld: energy_helper.cc:(.text+0x1380): undefined reference to `typeinfo for ns3::Object'
+/usr/bin/ld: energy_helper.cc:(.text+0x13b4): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0x13d1): undefined reference to `ns3::energy::SimpleDeviceEnergyModel::SimpleDeviceEnergyModel()'
+/usr/bin/ld: energy_helper.cc:(.text+0x13d9): undefined reference to `ns3::energy::SimpleDeviceEnergyModel::GetTypeId()'
+/usr/bin/ld: energy_helper.cc:(.text+0x13e4): undefined reference to `ns3::Object::SetTypeId(ns3::TypeId)'
+/usr/bin/ld: energy_helper.cc:(.text+0x13ec): undefined reference to `ns3::AttributeConstructionList::AttributeConstructionList()'
+/usr/bin/ld: energy_helper.cc:(.text+0x13f7): undefined reference to `ns3::Object::Construct(ns3::AttributeConstructionList const&)'
+/usr/bin/ld: energy_helper.cc:(.text+0x1411): undefined reference to `ns3::energy::SimpleDeviceEnergyModel::SetCurrentA(double)'
+/usr/bin/ld: energy_helper.cc:(.text+0x14a0): undefined reference to `ns3::energy::EnergySource::AppendDeviceEnergyModel(ns3::Ptr<ns3::energy::DeviceEnergyModel>)'
+/usr/bin/ld: energy_helper.cc:(.text+0x1541): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0x1559): undefined reference to `ns3::energy::EnergySourceContainer::Get(unsigned int) const'
+/usr/bin/ld: energy_helper.cc:(.text+0x1575): undefined reference to `typeinfo for ns3::energy::BasicEnergySource'
+/usr/bin/ld: energy_helper.cc:(.text+0x157c): undefined reference to `typeinfo for ns3::Object'
+/usr/bin/ld: energy_helper.cc:(.text+0x15b8): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0x15cc): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0x15e1): undefined reference to `ns3::energy::BasicEnergySource::GetTypeId()'
+/usr/bin/ld: energy_helper.cc:(.text+0x15ef): undefined reference to `ns3::Object::DoGetObject(ns3::TypeId) const'
+/usr/bin/ld: energy_helper.cc:(.text+0x1710): undefined reference to `ns3::energy::EnergySourceContainer::~EnergySourceContainer()'
+/usr/bin/ld: energy_helper.cc:(.text+0x1718): undefined reference to `ns3::BasicEnergySourceHelper::~BasicEnergySourceHelper()'
+/usr/bin/ld: energy_helper.cc:(.text+0x179c): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0x17b3): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0x17c4): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0x17d6): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text+0x17f4): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o):energy_helper.cc:(.text+0x1801): more undefined references to `ns3::Object::DoDelete()' follow
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o): in function `ns3::MakeEvent<uav::EnergyHelper::ApplyTemporaryDeviceEnergyDrain(uav::EnergyHelper::EnergyStats const&, double)::{lambda()#1}>(uav::EnergyHelper::ApplyTemporaryDeviceEnergyDrain(uav::EnergyHelper::EnergyStats const&, double)::{lambda()#1})::EventImplFunctional::Notify()':
+energy_helper.cc:(.text+0xe): undefined reference to `ns3::energy::SimpleDeviceEnergyModel::SetCurrentA(double)'
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o): in function `ns3::MakeEvent<uav::EnergyHelper::ApplyTemporaryDeviceEnergyDrain(uav::EnergyHelper::EnergyStats const&, double)::{lambda()#1}>(uav::EnergyHelper::ApplyTemporaryDeviceEnergyDrain(uav::EnergyHelper::EnergyStats const&, double)::{lambda()#1})::EventImplFunctional::~EventImplFunctional()':
+energy_helper.cc:(.text+0xa6): undefined reference to `ns3::EventImpl::~EventImpl()'
+/usr/bin/ld: energy_helper.cc:(.text+0xba): undefined reference to `ns3::EventImpl::~EventImpl()'
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o): in function `_GLOBAL__sub_I_energy_helper.cc':
+energy_helper.cc:(.text.startup+0xb6): undefined reference to `ns3::Time::StaticInit()'
+/usr/bin/ld: energy_helper.cc:(.text.startup+0x37d): undefined reference to `ns3::LogComponent::LogComponent(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, ns3::LogLevel)'
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o): in function `std::_Rb_tree<unsigned int, std::pair<unsigned int const, uav::EnergyHelper::EnergyStats>, std::_Select1st<std::pair<unsigned int const, uav::EnergyHelper::EnergyStats> >, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, uav::EnergyHelper::EnergyStats> > >::_M_erase(std::_Rb_tree_node<std::pair<unsigned int const, uav::EnergyHelper::EnergyStats> >*) [clone .isra.0]':
+energy_helper.cc:(.text._ZNSt8_Rb_treeIjSt4pairIKjN3uav12EnergyHelper11EnergyStatsEESt10_Select1stIS5_ESt4lessIjESaIS5_EE8_M_eraseEPSt13_Rb_tree_nodeIS5_E.isra.0[_ZNSt3mapIjN3uav12EnergyHelper11EnergyStatsESt4lessIjESaISt4pairIKjS2_EEED5Ev]+0xf5): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text._ZNSt8_Rb_treeIjSt4pairIKjN3uav12EnergyHelper11EnergyStatsEESt10_Select1stIS5_ESt4lessIjESaIS5_EE8_M_eraseEPSt13_Rb_tree_nodeIS5_E.isra.0[_ZNSt3mapIjN3uav12EnergyHelper11EnergyStatsESt4lessIjESaISt4pairIKjS2_EEED5Ev]+0x191): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text._ZNSt8_Rb_treeIjSt4pairIKjN3uav12EnergyHelper11EnergyStatsEESt10_Select1stIS5_ESt4lessIjESaIS5_EE8_M_eraseEPSt13_Rb_tree_nodeIS5_E.isra.0[_ZNSt3mapIjN3uav12EnergyHelper11EnergyStatsESt4lessIjESaISt4pairIKjS2_EEED5Ev]+0x1a1): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text._ZNSt8_Rb_treeIjSt4pairIKjN3uav12EnergyHelper11EnergyStatsEESt10_Select1stIS5_ESt4lessIjESaIS5_EE8_M_eraseEPSt13_Rb_tree_nodeIS5_E.isra.0[_ZNSt3mapIjN3uav12EnergyHelper11EnergyStatsESt4lessIjESaISt4pairIKjS2_EEED5Ev]+0x1f4): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text._ZNSt8_Rb_treeIjSt4pairIKjN3uav12EnergyHelper11EnergyStatsEESt10_Select1stIS5_ESt4lessIjESaIS5_EE8_M_eraseEPSt13_Rb_tree_nodeIS5_E.isra.0[_ZNSt3mapIjN3uav12EnergyHelper11EnergyStatsESt4lessIjESaISt4pairIKjS2_EEED5Ev]+0x1fb): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o):energy_helper.cc:(.text._ZNSt8_Rb_treeIjSt4pairIKjN3uav12EnergyHelper11EnergyStatsEESt10_Select1stIS5_ESt4lessIjESaIS5_EE8_M_eraseEPSt13_Rb_tree_nodeIS5_E.isra.0[_ZNSt3mapIjN3uav12EnergyHelper11EnergyStatsESt4lessIjESaISt4pairIKjS2_EEED5Ev]+0x24a): more undefined references to `ns3::Object::DoDelete()' follow
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o): in function `uav::EnergyHelper::ApplyTemporaryDeviceEnergyDrain(uav::EnergyHelper::EnergyStats const&, double) [clone .cold]':
+energy_helper.cc:(.text.unlikely+0xb0): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: energy_helper.cc:(.text.unlikely+0xbe): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o): in function `uav::EnergyHelper::Install(ns3::Ptr<ns3::Node>, double, double, double, double) [clone .cold]':
+energy_helper.cc:(.text.unlikely+0x1f2): undefined reference to `ns3::energy::EnergySourceContainer::~EnergySourceContainer()'
+/usr/bin/ld: energy_helper.cc:(.text.unlikely+0x1fa): undefined reference to `ns3::BasicEnergySourceHelper::~BasicEnergySourceHelper()'
+/usr/bin/ld: energy_helper.cc:(.text.unlikely+0x22a): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text.unlikely+0x241): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: energy_helper.cc:(.text.unlikely+0x27d): undefined reference to `vtable for ns3::DoubleValue'
+/usr/bin/ld: energy_helper.cc:(.text.unlikely+0x291): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: ../../lib/libuav_energy.a(energy_helper.cc.o): in function `ns3::Ptr<ns3::energy::SimpleDeviceEnergyModel>::~Ptr()':
+energy_helper.cc:(.text._ZN3ns33PtrINS_6energy23SimpleDeviceEnergyModelEED2Ev[_ZN3ns33PtrINS_6energy23SimpleDeviceEnergyModelEED5Ev]+0x1d): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o): in function `std::_Rb_tree<unsigned int, std::pair<unsigned int const, ns3::FlowMonitor::FlowStats>, std::_Select1st<std::pair<unsigned int const, ns3::FlowMonitor::FlowStats> >, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, ns3::FlowMonitor::FlowStats> > >::_M_erase(std::_Rb_tree_node<std::pair<unsigned int const, ns3::FlowMonitor::FlowStats> >*) [clone .isra.0]':
+metrics_collector.cc:(.text+0x5d2): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x5df): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x5ec): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x5f9): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x606): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o):metrics_collector.cc:(.text+0x613): more undefined references to `ns3::Time::MarkingTimes()' follow
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o): in function `std::_Rb_tree<unsigned int, std::pair<unsigned int const, ns3::FlowMonitor::FlowStats>, std::_Select1st<std::pair<unsigned int const, ns3::FlowMonitor::FlowStats> >, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, ns3::FlowMonitor::FlowStats> > >::_M_erase(std::_Rb_tree_node<std::pair<unsigned int const, ns3::FlowMonitor::FlowStats> >*) [clone .isra.0]':
+metrics_collector.cc:(.text+0x66d): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text+0x672): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x683): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text+0x688): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x699): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text+0x69e): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x6af): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text+0x6b4): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x6c5): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text+0x6ca): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x6db): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text+0x6e0): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x6f1): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text+0x6f6): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x707): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text+0x70c): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x71d): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o): in function `std::_Rb_tree<unsigned int, std::pair<unsigned int const, ns3::Ptr<ns3::energy::BasicEnergySource> >, std::_Select1st<std::pair<unsigned int const, ns3::Ptr<ns3::energy::BasicEnergySource> > >, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, ns3::Ptr<ns3::energy::BasicEnergySource> > > >::_M_erase(std::_Rb_tree_node<std::pair<unsigned int const, ns3::Ptr<ns3::energy::BasicEnergySource> > >*) [clone .isra.0]':
+metrics_collector.cc:(.text+0x827): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x8a9): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x8e2): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x91a): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x961): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o):metrics_collector.cc:(.text+0x99e): more undefined references to `ns3::Object::DoDelete()' follow
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o): in function `metrics::MetricsCollector::MetricsCollector()':
+metrics_collector.cc:(.text+0xa49): undefined reference to `ns3::FlowMonitorHelper::FlowMonitorHelper()'
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o): in function `metrics::MetricsCollector::~MetricsCollector()':
+metrics_collector.cc:(.text+0xbc1): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: metrics_collector.cc:(.text+0xbd1): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o): in function `metrics::MetricsCollector::Install(ns3::NodeContainer&)':
+metrics_collector.cc:(.text+0xc17): undefined reference to `ns3::FlowMonitorHelper::InstallAll()'
+/usr/bin/ld: metrics_collector.cc:(.text+0xc46): undefined reference to `ns3::NodeContainer::Begin() const'
+/usr/bin/ld: metrics_collector.cc:(.text+0xc58): undefined reference to `ns3::NodeContainer::End() const'
+/usr/bin/ld: metrics_collector.cc:(.text+0xc71): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: metrics_collector.cc:(.text+0xca1): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: metrics_collector.cc:(.text+0xcb1): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o): in function `metrics::MetricsCollector::RegisterEnergySource(ns3::Ptr<ns3::Node>, ns3::Ptr<ns3::energy::BasicEnergySource>)':
+metrics_collector.cc:(.text+0x164e): undefined reference to `ns3::Node::GetId() const'
+/usr/bin/ld: metrics_collector.cc:(.text+0x1761): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o): in function `metrics::MetricsCollector::Collect()':
+metrics_collector.cc:(.text+0x23d9): undefined reference to `ns3::FlowMonitor::CheckForLostPackets()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x23e2): undefined reference to `ns3::FlowMonitor::GetFlowStats() const'
+/usr/bin/ld: metrics_collector.cc:(.text+0x2486): undefined reference to `ns3::FlowMonitorHelper::GetClassifier()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x249b): undefined reference to `typeinfo for ns3::Ipv4FlowClassifier'
+/usr/bin/ld: metrics_collector.cc:(.text+0x24a2): undefined reference to `typeinfo for ns3::FlowClassifier'
+/usr/bin/ld: metrics_collector.cc:(.text+0x2564): undefined reference to `ns3::int64x64_t::Mul(ns3::int64x64_t const&)'
+/usr/bin/ld: metrics_collector.cc:(.text+0x2621): undefined reference to `ns3::int64x64_t::Mul(ns3::int64x64_t const&)'
+/usr/bin/ld: metrics_collector.cc:(.text+0x272b): undefined reference to `ns3::int64x64_t::Mul(ns3::int64x64_t const&)'
+/usr/bin/ld: metrics_collector.cc:(.text+0x27d8): undefined reference to `ns3::int64x64_t::Mul(ns3::int64x64_t const&)'
+/usr/bin/ld: metrics_collector.cc:(.text+0x2c13): undefined reference to `ns3::int64x64_t::MulByInvert(ns3::int64x64_t const&)'
+/usr/bin/ld: metrics_collector.cc:(.text+0x2c29): undefined reference to `ns3::int64x64_t::MulByInvert(ns3::int64x64_t const&)'
+/usr/bin/ld: metrics_collector.cc:(.text+0x2caf): undefined reference to `ns3::Time::SetDefaultNsResolution()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x2cdb): undefined reference to `ns3::Time::SetDefaultNsResolution()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x2d1f): undefined reference to `ns3::Time::SetDefaultNsResolution()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x2d44): undefined reference to `ns3::Time::SetDefaultNsResolution()'
+/usr/bin/ld: metrics_collector.cc:(.text+0x2de5): undefined reference to `ns3::int64x64_t::MulByInvert(ns3::int64x64_t const&)'
+/usr/bin/ld: metrics_collector.cc:(.text+0x2dfb): undefined reference to `ns3::int64x64_t::MulByInvert(ns3::int64x64_t const&)'
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o): in function `metrics::MetricsCollector::~MetricsCollector()':
+metrics_collector.cc:(.text+0xbb3): undefined reference to `ns3::FlowMonitorHelper::~FlowMonitorHelper()'
+/usr/bin/ld: metrics_collector.cc:(.text+0xbdd): undefined reference to `ns3::FlowMonitorHelper::~FlowMonitorHelper()'
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o): in function `_GLOBAL__sub_I_metrics_collector.cc':
+metrics_collector.cc:(.text.startup+0xb6): undefined reference to `ns3::Time::StaticInit()'
+/usr/bin/ld: metrics_collector.cc:(.text.startup+0x37d): undefined reference to `ns3::LogComponent::LogComponent(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, ns3::LogLevel)'
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o): in function `metrics::MetricsCollector::Install(ns3::NodeContainer&) [clone .cold]':
+metrics_collector.cc:(.text.unlikely+0x36): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o): in function `ns3::FlowMonitor::FlowStats::FlowStats(ns3::FlowMonitor::FlowStats const&)':
+metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x1f): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x3d): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x5b): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x79): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x97): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o):metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0xb5): more undefined references to `ns3::Time::MarkingTimes()' follow
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o): in function `ns3::FlowMonitor::FlowStats::FlowStats(ns3::FlowMonitor::FlowStats const&)':
+metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x544): undefined reference to `ns3::Time::Mark(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x554): undefined reference to `ns3::Time::Mark(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x564): undefined reference to `ns3::Time::Mark(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x575): undefined reference to `ns3::Time::Mark(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x585): undefined reference to `ns3::Time::Mark(ns3::Time*)'
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o):metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x595): more undefined references to `ns3::Time::Mark(ns3::Time*)' follow
+/usr/bin/ld: ../metrics/libuav_metrics.a(metrics_collector.cc.o): in function `ns3::FlowMonitor::FlowStats::FlowStats(ns3::FlowMonitor::FlowStats const&)':
+metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x71b): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x727): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x72c): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x738): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x73d): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x749): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x74e): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x75b): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x760): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x76d): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x772): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x77f): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x784): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x791): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x796): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x7a3): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x7a8): undefined reference to `ns3::Time::MarkingTimes()'
+/usr/bin/ld: metrics_collector.cc:(.text._ZN3ns311FlowMonitor9FlowStatsC2ERKS1_[_ZN3ns311FlowMonitor9FlowStatsC5ERKS1_]+0x7b4): undefined reference to `ns3::Time::Clear(ns3::Time*)'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `aodv_int::AodvHelperExt::Install(ns3::NodeContainer&)':
+aodv_helper_ext.cc:(.text+0x18c): undefined reference to `ns3::InternetStackHelper::SetRoutingHelper(ns3::Ipv4RoutingHelper const&)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x22a): undefined reference to `ns3::InternetStackHelper::Install(ns3::NodeContainer) const'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x258): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x285): undefined reference to `ns3::InternetStackHelper::InternetStackHelper(ns3::InternetStackHelper const&)'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `aodv_int::AodvHelperExt::AttachUavMobility(ns3::NodeContainer&, double, double, double, double)':
+aodv_helper_ext.cc:(.text+0x34b): undefined reference to `ns3::MobilityHelper::MobilityHelper()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x7e3): undefined reference to `ns3::StringValue::StringValue(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x804): undefined reference to `ns3::Rectangle::Rectangle(double, double, double, double)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x817): undefined reference to `ns3::RectangleValue::RectangleValue(ns3::Rectangle const&)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x8e5): undefined reference to `ns3::ObjectFactory::SetTypeId(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x95c): undefined reference to `ns3::ObjectFactory::DoSet(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, ns3::AttributeValue const&)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x99d): undefined reference to `ns3::ObjectFactory::DoSet(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, ns3::AttributeValue const&)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0xa08): undefined reference to `vtable for ns3::RectangleValue'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0xa1c): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0xa23): undefined reference to `vtable for ns3::StringValue'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0xa5f): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0xbdc): undefined reference to `ns3::MobilityHelper::Install(ns3::NodeContainer) const'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0xc18): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0xc4b): undefined reference to `ns3::MobilityHelper::~MobilityHelper()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `aodv_int::AodvHelperExt::AodvHelperExt()':
+aodv_helper_ext.cc:(.text+0x176e): undefined reference to `ns3::AodvHelper::AodvHelper()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x1777): undefined reference to `ns3::InternetStackHelper::InternetStackHelper()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `aodv_int::AodvHelperExt::ConnectForwardTrace(std::function<void (unsigned int, ns3::Ptr<ns3::Packet>)>)':
+aodv_helper_ext.cc:(.text+0x1d1f): undefined reference to `ns3::NodeList::Begin()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x1d29): undefined reference to `ns3::NodeList::End()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x1d7a): undefined reference to `ns3::Node::GetId() const'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x1e3b): undefined reference to `ns3::Object::AggregateObject(ns3::Ptr<ns3::Object>)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x1eb0): undefined reference to `ns3::Node::GetNDevices() const'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x1ec9): undefined reference to `ns3::Node::GetDevice(unsigned int) const'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x1f0f): undefined reference to `ns3::ObjectBase::TraceConnectWithoutContext(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, ns3::CallbackBase const&)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x1f57): undefined reference to `ns3::ObjectBase::TraceConnectWithoutContext(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, ns3::CallbackBase const&)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x1f9c): undefined reference to `ns3::ObjectBase::TraceConnectWithoutContext(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, ns3::CallbackBase const&)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x1fd1): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x20a1): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x20b4): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x20c4): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x20e4): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o):aodv_helper_ext.cc:(.text+0x2159): more undefined references to `ns3::Object::DoDelete()' follow
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `aodv_int::AodvHelperExt::~AodvHelperExt()':
+aodv_helper_ext.cc:(.text+0x2394): undefined reference to `ns3::InternetStackHelper::~InternetStackHelper()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x239b): undefined reference to `vtable for ns3::AodvHelper'
+/usr/bin/ld: aodv_helper_ext.cc:(.text+0x23b4): undefined reference to `ns3::Ipv4RoutingHelper::~Ipv4RoutingHelper()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `ns3::TypeId::AddConstructor<aodv_int::TraceBinder>()::Maker::Create()':
+aodv_helper_ext.cc:(.text._ZZN3ns36TypeId14AddConstructorIN8aodv_int11TraceBinderEEES0_vEN5Maker6CreateEv[_ZZN3ns36TypeId14AddConstructorIN8aodv_int11TraceBinderEEES0_vEN5Maker6CreateEv]+0x36): undefined reference to `ns3::Object::Object()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `_GLOBAL__sub_I_aodv_helper_ext.cc':
+aodv_helper_ext.cc:(.text.startup+0xad): undefined reference to `ns3::Time::StaticInit()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text.startup+0xf6): undefined reference to `ns3::LogComponent::LogComponent(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, ns3::LogLevel)'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `ns3::CallbackComponent<ns3::Ptr<aodv_int::TraceBinder>, true>::~CallbackComponent()':
+aodv_helper_ext.cc:(.text._ZN3ns317CallbackComponentINS_3PtrIN8aodv_int11TraceBinderEEELb1EED2Ev[_ZN3ns317CallbackComponentINS_3PtrIN8aodv_int11TraceBinderEEELb1EED5Ev]+0x2d): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `ns3::CallbackComponent<ns3::Ptr<aodv_int::TraceBinder>, true>::~CallbackComponent()':
+aodv_helper_ext.cc:(.text._ZN3ns317CallbackComponentINS_3PtrIN8aodv_int11TraceBinderEEELb1EED0Ev[_ZN3ns317CallbackComponentINS_3PtrIN8aodv_int11TraceBinderEEELb1EED5Ev]+0x39): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `std::_Function_handler<void (ns3::Ptr<ns3::Packet const>), ns3::Callback<void, ns3::Ptr<ns3::Packet const> >::Callback<void (aodv_int::TraceBinder::*)(ns3::Ptr<ns3::Packet const>), ns3::Ptr<aodv_int::TraceBinder>, 0>(void (aodv_int::TraceBinder::*)(ns3::Ptr<ns3::Packet const>), ns3::Ptr<aodv_int::TraceBinder>)::{lambda((auto:1&&)...)#1}>::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)':
+aodv_helper_ext.cc:(.text._ZNSt17_Function_handlerIFvN3ns33PtrIKNS0_6PacketEEEEZNS0_8CallbackIvJS4_EEC4IMN8aodv_int11TraceBinderEFvS4_EJNS1_ISA_EEELi0EEET_DpT0_EUlDpOT_E_E10_M_managerERSt9_Any_dataRKSM_St18_Manager_operation[_ZNSt17_Function_handlerIFvN3ns33PtrIKNS0_6PacketEEEEZNS0_8CallbackIvJS4_EEC4IMN8aodv_int11TraceBinderEFvS4_EJNS1_ISA_EEELi0EEET_DpT0_EUlDpOT_E_E10_M_managerERSt9_Any_dataRKSM_St18_Manager_operation]+0xf4): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `aodv_int::TraceBinder::~TraceBinder()':
+aodv_helper_ext.cc:(.text._ZN8aodv_int11TraceBinderD2Ev[_ZN8aodv_int11TraceBinderD5Ev]+0x5f): undefined reference to `ns3::Object::~Object()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZN8aodv_int11TraceBinderD2Ev[_ZN8aodv_int11TraceBinderD5Ev]+0x8e): undefined reference to `ns3::Object::~Object()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `aodv_int::TraceBinder::~TraceBinder()':
+aodv_helper_ext.cc:(.text._ZN8aodv_int11TraceBinderD0Ev[_ZN8aodv_int11TraceBinderD5Ev]+0x59): undefined reference to `ns3::Object::~Object()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `ns3::Ptr<ns3::Packet const>::~Ptr()':
+aodv_helper_ext.cc:(.text._ZN3ns33PtrIKNS_6PacketEED2Ev[_ZN3ns33PtrIKNS_6PacketEED5Ev]+0x7b): undefined reference to `ns3::ByteTagList::~ByteTagList()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZN3ns33PtrIKNS_6PacketEED2Ev[_ZN3ns33PtrIKNS_6PacketEED5Ev]+0x84): undefined reference to `ns3::Buffer::~Buffer()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZN3ns33PtrIKNS_6PacketEED2Ev[_ZN3ns33PtrIKNS_6PacketEED5Ev]+0xb1): undefined reference to `ns3::PacketMetadata::Recycle(ns3::PacketMetadata::Data*)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZN3ns33PtrIKNS_6PacketEED2Ev[_ZN3ns33PtrIKNS_6PacketEED5Ev]+0xc4): undefined reference to `ns3::NixVector::~NixVector()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `std::_Function_handler<void (ns3::Ptr<aodv_int::TraceBinder>, ns3::Ptr<ns3::Packet const>), void (aodv_int::TraceBinder::*)(ns3::Ptr<ns3::Packet const>)>::_M_invoke(std::_Any_data const&, ns3::Ptr<aodv_int::TraceBinder>&&, ns3::Ptr<ns3::Packet const>&&)':
+aodv_helper_ext.cc:(.text._ZNSt17_Function_handlerIFvN3ns33PtrIN8aodv_int11TraceBinderEEENS1_IKNS0_6PacketEEEEMS3_FvS7_EE9_M_invokeERKSt9_Any_dataOS4_OS7_[_ZNSt17_Function_handlerIFvN3ns33PtrIN8aodv_int11TraceBinderEEENS1_IKNS0_6PacketEEEEMS3_FvS7_EE9_M_invokeERKSt9_Any_dataOS4_OS7_]+0xe3): undefined reference to `ns3::ByteTagList::~ByteTagList()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZNSt17_Function_handlerIFvN3ns33PtrIN8aodv_int11TraceBinderEEENS1_IKNS0_6PacketEEEEMS3_FvS7_EE9_M_invokeERKSt9_Any_dataOS4_OS7_[_ZNSt17_Function_handlerIFvN3ns33PtrIN8aodv_int11TraceBinderEEENS1_IKNS0_6PacketEEEEMS3_FvS7_EE9_M_invokeERKSt9_Any_dataOS4_OS7_]+0xec): undefined reference to `ns3::Buffer::~Buffer()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZNSt17_Function_handlerIFvN3ns33PtrIN8aodv_int11TraceBinderEEENS1_IKNS0_6PacketEEEEMS3_FvS7_EE9_M_invokeERKSt9_Any_dataOS4_OS7_[_ZNSt17_Function_handlerIFvN3ns33PtrIN8aodv_int11TraceBinderEEENS1_IKNS0_6PacketEEEEMS3_FvS7_EE9_M_invokeERKSt9_Any_dataOS4_OS7_]+0x119): undefined reference to `ns3::PacketMetadata::Recycle(ns3::PacketMetadata::Data*)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZNSt17_Function_handlerIFvN3ns33PtrIN8aodv_int11TraceBinderEEENS1_IKNS0_6PacketEEEEMS3_FvS7_EE9_M_invokeERKSt9_Any_dataOS4_OS7_[_ZNSt17_Function_handlerIFvN3ns33PtrIN8aodv_int11TraceBinderEEENS1_IKNS0_6PacketEEEEMS3_FvS7_EE9_M_invokeERKSt9_Any_dataOS4_OS7_]+0x124): undefined reference to `ns3::NixVector::~NixVector()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `ns3::TypeId ns3::TypeId::AddConstructor<aodv_int::TraceBinder>()':
+aodv_helper_ext.cc:(.text._ZN3ns36TypeId14AddConstructorIN8aodv_int11TraceBinderEEES0_v[_ZN3ns36TypeId14AddConstructorIN8aodv_int11TraceBinderEEES0_v]+0x2d): undefined reference to `ns3::Callback<ns3::ObjectBase*> ns3::MakeCallback<ns3::ObjectBase*>(ns3::ObjectBase* (*)())'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZN3ns36TypeId14AddConstructorIN8aodv_int11TraceBinderEEES0_v[_ZN3ns36TypeId14AddConstructorIN8aodv_int11TraceBinderEEES0_v]+0x56): undefined reference to `ns3::TypeId::DoAddConstructor(ns3::Callback<ns3::ObjectBase*>)'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `aodv_int::TraceBinder::TraceHandler(ns3::Ptr<ns3::Packet const>)':
+aodv_helper_ext.cc:(.text._ZN8aodv_int11TraceBinder12TraceHandlerEN3ns33PtrIKNS1_6PacketEEE[_ZN8aodv_int11TraceBinder12TraceHandlerEN3ns33PtrIKNS1_6PacketEEE]+0x39): undefined reference to `ns3::Packet::Copy() const'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `aodv_int::AodvHelperExt::AttachUavMobility(ns3::NodeContainer&, double, double, double, double) [clone .cold]':
+aodv_helper_ext.cc:(.text.unlikely+0x40): undefined reference to `vtable for ns3::RectangleValue'
+/usr/bin/ld: aodv_helper_ext.cc:(.text.unlikely+0x54): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text.unlikely+0x5b): undefined reference to `vtable for ns3::StringValue'
+/usr/bin/ld: aodv_helper_ext.cc:(.text.unlikely+0x7e): undefined reference to `ns3::AttributeValue::~AttributeValue()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text.unlikely+0xcd): undefined reference to `ns3::MobilityHelper::~MobilityHelper()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `aodv_int::AodvHelperExt::AodvHelperExt() [clone .cold]':
+aodv_helper_ext.cc:(.text.unlikely+0x17b): undefined reference to `vtable for ns3::AodvHelper'
+/usr/bin/ld: aodv_helper_ext.cc:(.text.unlikely+0x193): undefined reference to `ns3::Ipv4RoutingHelper::~Ipv4RoutingHelper()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `aodv_int::AodvHelperExt::ConnectForwardTrace(std::function<void (unsigned int, ns3::Ptr<ns3::Packet>)>) [clone .cold]':
+aodv_helper_ext.cc:(.text.unlikely+0x290): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text.unlikely+0x2b3): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text.unlikely+0x2bd): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `ns3::Ptr<aodv_int::TraceBinder>::~Ptr()':
+aodv_helper_ext.cc:(.text._ZN3ns33PtrIN8aodv_int11TraceBinderEED2Ev[_ZN3ns33PtrIN8aodv_int11TraceBinderEED5Ev]+0x1d): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `std::_Function_handler<void (ns3::Ptr<ns3::Packet const>), ns3::Callback<void, ns3::Ptr<ns3::Packet const> >::Callback<void (aodv_int::TraceBinder::*)(ns3::Ptr<ns3::Packet const>), ns3::Ptr<aodv_int::TraceBinder>, 0>(void (aodv_int::TraceBinder::*)(ns3::Ptr<ns3::Packet const>), ns3::Ptr<aodv_int::TraceBinder>)::{lambda((auto:1&&)...)#1}>::_M_invoke(std::_Any_data const&, ns3::Ptr<ns3::Packet const>&&)':
+aodv_helper_ext.cc:(.text._ZNSt17_Function_handlerIFvN3ns33PtrIKNS0_6PacketEEEEZNS0_8CallbackIvJS4_EEC4IMN8aodv_int11TraceBinderEFvS4_EJNS1_ISA_EEELi0EEET_DpT0_EUlDpOT_E_E9_M_invokeERKSt9_Any_dataOS4_[_ZNSt17_Function_handlerIFvN3ns33PtrIKNS0_6PacketEEEEZNS0_8CallbackIvJS4_EEC4IMN8aodv_int11TraceBinderEFvS4_EJNS1_ISA_EEELi0EEET_DpT0_EUlDpOT_E_E9_M_invokeERKSt9_Any_dataOS4_]+0xb1): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZNSt17_Function_handlerIFvN3ns33PtrIKNS0_6PacketEEEEZNS0_8CallbackIvJS4_EEC4IMN8aodv_int11TraceBinderEFvS4_EJNS1_ISA_EEELi0EEET_DpT0_EUlDpOT_E_E9_M_invokeERKSt9_Any_dataOS4_[_ZNSt17_Function_handlerIFvN3ns33PtrIKNS0_6PacketEEEEZNS0_8CallbackIvJS4_EEC4IMN8aodv_int11TraceBinderEFvS4_EJNS1_ISA_EEELi0EEET_DpT0_EUlDpOT_E_E9_M_invokeERKSt9_Any_dataOS4_]+0x12b): undefined reference to `ns3::ByteTagList::~ByteTagList()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZNSt17_Function_handlerIFvN3ns33PtrIKNS0_6PacketEEEEZNS0_8CallbackIvJS4_EEC4IMN8aodv_int11TraceBinderEFvS4_EJNS1_ISA_EEELi0EEET_DpT0_EUlDpOT_E_E9_M_invokeERKSt9_Any_dataOS4_[_ZNSt17_Function_handlerIFvN3ns33PtrIKNS0_6PacketEEEEZNS0_8CallbackIvJS4_EEC4IMN8aodv_int11TraceBinderEFvS4_EJNS1_ISA_EEELi0EEET_DpT0_EUlDpOT_E_E9_M_invokeERKSt9_Any_dataOS4_]+0x134): undefined reference to `ns3::Buffer::~Buffer()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZNSt17_Function_handlerIFvN3ns33PtrIKNS0_6PacketEEEEZNS0_8CallbackIvJS4_EEC4IMN8aodv_int11TraceBinderEFvS4_EJNS1_ISA_EEELi0EEET_DpT0_EUlDpOT_E_E9_M_invokeERKSt9_Any_dataOS4_[_ZNSt17_Function_handlerIFvN3ns33PtrIKNS0_6PacketEEEEZNS0_8CallbackIvJS4_EEC4IMN8aodv_int11TraceBinderEFvS4_EJNS1_ISA_EEELi0EEET_DpT0_EUlDpOT_E_E9_M_invokeERKSt9_Any_dataOS4_]+0x161): undefined reference to `ns3::PacketMetadata::Recycle(ns3::PacketMetadata::Data*)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZNSt17_Function_handlerIFvN3ns33PtrIKNS0_6PacketEEEEZNS0_8CallbackIvJS4_EEC4IMN8aodv_int11TraceBinderEFvS4_EJNS1_ISA_EEELi0EEET_DpT0_EUlDpOT_E_E9_M_invokeERKSt9_Any_dataOS4_[_ZNSt17_Function_handlerIFvN3ns33PtrIKNS0_6PacketEEEEZNS0_8CallbackIvJS4_EEC4IMN8aodv_int11TraceBinderEFvS4_EJNS1_ISA_EEELi0EEET_DpT0_EUlDpOT_E_E9_M_invokeERKSt9_Any_dataOS4_]+0x174): undefined reference to `ns3::NixVector::~NixVector()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `ns3::Ptr<aodv_int::TraceBinder> ns3::CreateObject<aodv_int::TraceBinder>()':
+aodv_helper_ext.cc:(.text._ZN3ns312CreateObjectIN8aodv_int11TraceBinderEJEEENS_3PtrIT_EEDpOT0_[_ZN3ns312CreateObjectIN8aodv_int11TraceBinderEJEEENS_3PtrIT_EEDpOT0_]+0x57): undefined reference to `ns3::Object::Object()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZN3ns312CreateObjectIN8aodv_int11TraceBinderEJEEENS_3PtrIT_EEDpOT0_[_ZN3ns312CreateObjectIN8aodv_int11TraceBinderEJEEENS_3PtrIT_EEDpOT0_]+0xa3): undefined reference to `ns3::Object::SetTypeId(ns3::TypeId)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZN3ns312CreateObjectIN8aodv_int11TraceBinderEJEEENS_3PtrIT_EEDpOT0_[_ZN3ns312CreateObjectIN8aodv_int11TraceBinderEJEEENS_3PtrIT_EEDpOT0_]+0xab): undefined reference to `ns3::AttributeConstructionList::AttributeConstructionList()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZN3ns312CreateObjectIN8aodv_int11TraceBinderEJEEENS_3PtrIT_EEDpOT0_[_ZN3ns312CreateObjectIN8aodv_int11TraceBinderEJEEENS_3PtrIT_EEDpOT0_]+0xb6): undefined reference to `ns3::Object::Construct(ns3::AttributeConstructionList const&)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZN3ns312CreateObjectIN8aodv_int11TraceBinderEJEEENS_3PtrIT_EEDpOT0_[_ZN3ns312CreateObjectIN8aodv_int11TraceBinderEJEEENS_3PtrIT_EEDpOT0_]+0x169): undefined reference to `ns3::TypeId::TypeId(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZN3ns312CreateObjectIN8aodv_int11TraceBinderEJEEENS_3PtrIT_EEDpOT0_[_ZN3ns312CreateObjectIN8aodv_int11TraceBinderEJEEENS_3PtrIT_EEDpOT0_]+0x176): undefined reference to `ns3::Object::GetTypeId()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZN3ns312CreateObjectIN8aodv_int11TraceBinderEJEEENS_3PtrIT_EEDpOT0_[_ZN3ns312CreateObjectIN8aodv_int11TraceBinderEJEEENS_3PtrIT_EEDpOT0_]+0x18c): undefined reference to `ns3::TypeId::SetParent(ns3::TypeId)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZN3ns312CreateObjectIN8aodv_int11TraceBinderEJEEENS_3PtrIT_EEDpOT0_[_ZN3ns312CreateObjectIN8aodv_int11TraceBinderEJEEENS_3PtrIT_EEDpOT0_]+0x1cb): undefined reference to `ns3::TypeId::SetGroupName(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `ns3::Callback<void, ns3::Ptr<ns3::Packet const> >::Callback<void (aodv_int::TraceBinder::*)(ns3::Ptr<ns3::Packet const>), ns3::Ptr<aodv_int::TraceBinder>, 0>(void (aodv_int::TraceBinder::*)(ns3::Ptr<ns3::Packet const>), ns3::Ptr<aodv_int::TraceBinder>)':
+aodv_helper_ext.cc:(.text._ZN3ns38CallbackIvJNS_3PtrIKNS_6PacketEEEEEC2IMN8aodv_int11TraceBinderEFvS4_EJNS1_IS8_EEELi0EEET_DpT0_[_ZN3ns38CallbackIvJNS_3PtrIKNS_6PacketEEEEEC5IMN8aodv_int11TraceBinderEFvS4_EJNS1_IS8_EEELi0EEET_DpT0_]+0x469): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZN3ns38CallbackIvJNS_3PtrIKNS_6PacketEEEEEC2IMN8aodv_int11TraceBinderEFvS4_EJNS1_IS8_EEELi0EEET_DpT0_[_ZN3ns38CallbackIvJNS_3PtrIKNS_6PacketEEEEEC5IMN8aodv_int11TraceBinderEFvS4_EJNS1_IS8_EEELi0EEET_DpT0_]+0x5ce): undefined reference to `ns3::Object::DoDelete()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o): in function `ns3::CallbackImpl<void, ns3::Ptr<ns3::Packet const> >::DoGetTypeid[abi:cxx11]()':
+aodv_helper_ext.cc:(.text._ZN3ns312CallbackImplIvJNS_3PtrIKNS_6PacketEEEEE11DoGetTypeidB5cxx11Ev[_ZN3ns312CallbackImplIvJNS_3PtrIKNS_6PacketEEEEE11DoGetTypeidB5cxx11Ev]+0x7b5): undefined reference to `ns3::Demangle(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/ld: aodv_helper_ext.cc:(.text._ZN3ns312CallbackImplIvJNS_3PtrIKNS_6PacketEEEEE11DoGetTypeidB5cxx11Ev[_ZN3ns312CallbackImplIvJNS_3PtrIKNS_6PacketEEEEE11DoGetTypeidB5cxx11Ev]+0x8c1): undefined reference to `ns3::Demangle(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o):(.data.rel.ro._ZTIN8aodv_int11TraceBinderE[_ZTIN8aodv_int11TraceBinderE]+0x10): undefined reference to `typeinfo for ns3::Object'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o):(.data.rel.ro._ZTVN8aodv_int11TraceBinderE[_ZTVN8aodv_int11TraceBinderE]+0x20): undefined reference to `ns3::Object::GetInstanceTypeId() const'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o):(.data.rel.ro._ZTVN8aodv_int11TraceBinderE[_ZTVN8aodv_int11TraceBinderE]+0x28): undefined reference to `ns3::ObjectBase::NotifyConstructionCompleted()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o):(.data.rel.ro._ZTVN8aodv_int11TraceBinderE[_ZTVN8aodv_int11TraceBinderE]+0x30): undefined reference to `ns3::Object::NotifyNewAggregate()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o):(.data.rel.ro._ZTVN8aodv_int11TraceBinderE[_ZTVN8aodv_int11TraceBinderE]+0x38): undefined reference to `ns3::Object::DoInitialize()'
+/usr/bin/ld: ../aodv_integration/libuav_aodv_ext.a(aodv_helper_ext.cc.o):(.data.rel.ro._ZTVN8aodv_int11TraceBinderE[_ZTVN8aodv_int11TraceBinderE]+0x40): undefined reference to `ns3::Object::DoDispose()'
+/usr/bin/ld: ../auth/libauth_protocol.a(auth_protocol.cc.o): in function `_GLOBAL__sub_I_auth_protocol.cc':
+auth_protocol.cc:(.text.startup+0x61): undefined reference to `ns3::LogComponent::LogComponent(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, ns3::LogLevel)'
+/usr/bin/ld: warning: creating DT_TEXTREL in a PIE
+collect2: error: ld returned 1 exit status
+gmake[3]: *** [src/main/CMakeFiles/scenario_auth_to_bs.dir/build.make:104: src/main/scenario_auth_to_bs] Error 1
+gmake[3]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+gmake[2]: *** [CMakeFiles/Makefile2:342: src/main/CMakeFiles/scenario_auth_to_bs.dir/all] Error 2
+gmake[2]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+gmake[1]: *** [CMakeFiles/Makefile2:349: src/main/CMakeFiles/scenario_auth_to_bs.dir/rule] Error 2
+gmake[1]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+gmake: *** [Makefile:234: scenario_auth_to_bs] Error 2

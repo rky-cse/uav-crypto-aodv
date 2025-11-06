@@ -1,0 +1,35 @@
+# experiments/sweep_params.yaml
+# Parameter sweep configuration for Secure Multi-hop UAV Communication experiments.
+
+defaults:
+  repeats: 3
+  build_dir: "../build"
+  output_dir: "./results"
+  sim_time: 60
+  seed: 12345
+
+# Define parameter groups
+parameters:
+  n_nodes: [5, 10, 15, 20]
+  mobility_speed: [5.0, 10.0, 20.0]      # m/s
+  tx_range: [100, 200, 300]              # meters
+  crypto_backend: ["libsodium", "openssl"]
+  payload_size: [512, 1024, 2048]        # bytes
+
+# Additional flags to pass to scenario
+scenario_flags:
+  enable_energy_model: true
+  enable_crypto_timing: true
+  routing_protocol: "AODV"
+
+# Output configuration
+output:
+  save_csv: true
+  save_flowmon: true
+  save_pcap: false
+  result_summary_file: "summary.csv"
+
+# Notes:
+# - Each combination of (n_nodes, mobility_speed, tx_range, crypto_backend)
+#   will be run 'repeats' times.
+# - The script parse_results.py will read this YAML to launch and analyze.

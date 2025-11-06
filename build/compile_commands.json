@@ -1,0 +1,50 @@
+[
+{
+  "directory": "/mnt/e/minor-aodv/uav-crypto-aodv/build/src/crypto",
+  "command": "/usr/bin/c++ -DUSE_LIBSODIUM -I/mnt/e/minor-aodv/uav-crypto-aodv/src -I/home/rky_cse/ns-3.46/build/include -I/mnt/e/minor-aodv/uav-crypto-aodv/src/crypto -O3 -DNDEBUG -std=c++20 -fPIC -o CMakeFiles/crypto_backends.dir/backend_libsodium.cc.o -c /mnt/e/minor-aodv/uav-crypto-aodv/src/crypto/backend_libsodium.cc",
+  "file": "/mnt/e/minor-aodv/uav-crypto-aodv/src/crypto/backend_libsodium.cc",
+  "output": "src/crypto/CMakeFiles/crypto_backends.dir/backend_libsodium.cc.o"
+},
+{
+  "directory": "/mnt/e/minor-aodv/uav-crypto-aodv/build/src/crypto",
+  "command": "/usr/bin/c++ -DUSE_LIBSODIUM -I/mnt/e/minor-aodv/uav-crypto-aodv/src -I/home/rky_cse/ns-3.46/build/include -I/mnt/e/minor-aodv/uav-crypto-aodv/src/crypto -O3 -DNDEBUG -std=c++20 -fPIC -o CMakeFiles/crypto_backends.dir/backend_openssl.cc.o -c /mnt/e/minor-aodv/uav-crypto-aodv/src/crypto/backend_openssl.cc",
+  "file": "/mnt/e/minor-aodv/uav-crypto-aodv/src/crypto/backend_openssl.cc",
+  "output": "src/crypto/CMakeFiles/crypto_backends.dir/backend_openssl.cc.o"
+},
+{
+  "directory": "/mnt/e/minor-aodv/uav-crypto-aodv/build/src/auth",
+  "command": "/usr/bin/c++  -I/mnt/e/minor-aodv/uav-crypto-aodv/src -I/home/rky_cse/ns-3.46/build/include -I/mnt/e/minor-aodv/uav-crypto-aodv/src/auth -I/mnt/e/minor-aodv/uav-crypto-aodv/src/crypto -O3 -DNDEBUG -std=c++20 -fPIC -o CMakeFiles/auth_protocol.dir/auth_protocol.cc.o -c /mnt/e/minor-aodv/uav-crypto-aodv/src/auth/auth_protocol.cc",
+  "file": "/mnt/e/minor-aodv/uav-crypto-aodv/src/auth/auth_protocol.cc",
+  "output": "src/auth/CMakeFiles/auth_protocol.dir/auth_protocol.cc.o"
+},
+{
+  "directory": "/mnt/e/minor-aodv/uav-crypto-aodv/build/src/energy",
+  "command": "/usr/bin/c++  -I/mnt/e/minor-aodv/uav-crypto-aodv/src -I/home/rky_cse/ns-3.46/build/include -I/mnt/e/minor-aodv/uav-crypto-aodv/src/energy -isystem /home/rky_cse/ns-3.46 -O3 -DNDEBUG -std=c++20 -fPIC -o CMakeFiles/uav_energy.dir/energy_helper.cc.o -c /mnt/e/minor-aodv/uav-crypto-aodv/src/energy/energy_helper.cc",
+  "file": "/mnt/e/minor-aodv/uav-crypto-aodv/src/energy/energy_helper.cc",
+  "output": "src/energy/CMakeFiles/uav_energy.dir/energy_helper.cc.o"
+},
+{
+  "directory": "/mnt/e/minor-aodv/uav-crypto-aodv/build/src/aodv_integration",
+  "command": "/usr/bin/c++  -I/mnt/e/minor-aodv/uav-crypto-aodv/src -I/home/rky_cse/ns-3.46/build/include -I/mnt/e/minor-aodv/uav-crypto-aodv/src/aodv_integration -isystem /home/rky_cse/ns-3.46 -O3 -DNDEBUG -std=c++20 -fPIC -o CMakeFiles/uav_aodv_ext.dir/aodv_helper_ext.cc.o -c /mnt/e/minor-aodv/uav-crypto-aodv/src/aodv_integration/aodv_helper_ext.cc",
+  "file": "/mnt/e/minor-aodv/uav-crypto-aodv/src/aodv_integration/aodv_helper_ext.cc",
+  "output": "src/aodv_integration/CMakeFiles/uav_aodv_ext.dir/aodv_helper_ext.cc.o"
+},
+{
+  "directory": "/mnt/e/minor-aodv/uav-crypto-aodv/build/src/metrics",
+  "command": "/usr/bin/c++  -I/mnt/e/minor-aodv/uav-crypto-aodv/src -I/home/rky_cse/ns-3.46/build/include -I/mnt/e/minor-aodv/uav-crypto-aodv/src/metrics -isystem /home/rky_cse/ns-3.46 -O3 -DNDEBUG -std=c++20 -fPIC -o CMakeFiles/uav_metrics.dir/metrics_collector.cc.o -c /mnt/e/minor-aodv/uav-crypto-aodv/src/metrics/metrics_collector.cc",
+  "file": "/mnt/e/minor-aodv/uav-crypto-aodv/src/metrics/metrics_collector.cc",
+  "output": "src/metrics/CMakeFiles/uav_metrics.dir/metrics_collector.cc.o"
+},
+{
+  "directory": "/mnt/e/minor-aodv/uav-crypto-aodv/build/src/main",
+  "command": "/usr/bin/c++  -I/mnt/e/minor-aodv/uav-crypto-aodv/src -I/home/rky_cse/ns-3.46/build/include -I/mnt/e/minor-aodv/uav-crypto-aodv/src/main -I/mnt/e/minor-aodv/uav-crypto-aodv/src/main/.. -I/mnt/e/minor-aodv/uav-crypto-aodv/src/energy -I/mnt/e/minor-aodv/uav-crypto-aodv/src/metrics -I/mnt/e/minor-aodv/uav-crypto-aodv/src/aodv_integration -I/mnt/e/minor-aodv/uav-crypto-aodv/src/crypto -I/mnt/e/minor-aodv/uav-crypto-aodv/src/auth -isystem /home/rky_cse/ns-3.46 -O3 -DNDEBUG -std=c++20 -fPIE -o CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o -c /mnt/e/minor-aodv/uav-crypto-aodv/src/main/scenario_auth_to_bs.cc",
+  "file": "/mnt/e/minor-aodv/uav-crypto-aodv/src/main/scenario_auth_to_bs.cc",
+  "output": "src/main/CMakeFiles/scenario_auth_to_bs.dir/scenario_auth_to_bs.cc.o"
+},
+{
+  "directory": "/mnt/e/minor-aodv/uav-crypto-aodv/build/src/main",
+  "command": "/usr/bin/c++  -I/mnt/e/minor-aodv/uav-crypto-aodv/src -I/home/rky_cse/ns-3.46/build/include -I/mnt/e/minor-aodv/uav-crypto-aodv/src/main -I/mnt/e/minor-aodv/uav-crypto-aodv/src/main/.. -I/mnt/e/minor-aodv/uav-crypto-aodv/src/energy -I/mnt/e/minor-aodv/uav-crypto-aodv/src/metrics -I/mnt/e/minor-aodv/uav-crypto-aodv/src/aodv_integration -I/mnt/e/minor-aodv/uav-crypto-aodv/src/crypto -I/mnt/e/minor-aodv/uav-crypto-aodv/src/auth -isystem /home/rky_cse/ns-3.46 -O3 -DNDEBUG -std=c++20 -fPIE -o CMakeFiles/scenario_p2p_encrypted.dir/scenario_p2p_encrypted.cc.o -c /mnt/e/minor-aodv/uav-crypto-aodv/src/main/scenario_p2p_encrypted.cc",
+  "file": "/mnt/e/minor-aodv/uav-crypto-aodv/src/main/scenario_p2p_encrypted.cc",
+  "output": "src/main/CMakeFiles/scenario_p2p_encrypted.dir/scenario_p2p_encrypted.cc.o"
+}
+]

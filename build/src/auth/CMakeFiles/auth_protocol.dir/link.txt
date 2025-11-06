@@ -1,0 +1,2 @@
+/usr/bin/ar qc libauth_protocol.a CMakeFiles/auth_protocol.dir/auth_protocol.cc.o
+/usr/bin/ranlib libauth_protocol.a

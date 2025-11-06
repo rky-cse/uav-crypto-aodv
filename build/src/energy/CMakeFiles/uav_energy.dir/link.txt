@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libuav_energy.a CMakeFiles/uav_energy.dir/energy_helper.cc.o
+/usr/bin/ranlib ../../lib/libuav_energy.a

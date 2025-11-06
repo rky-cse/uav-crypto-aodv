@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcrypto_backends.a CMakeFiles/crypto_backends.dir/backend_libsodium.cc.o CMakeFiles/crypto_backends.dir/backend_openssl.cc.o
+/usr/bin/ranlib libcrypto_backends.a

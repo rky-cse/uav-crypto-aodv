@@ -1,0 +1,25 @@
+/usr/bin/cmake -S/mnt/e/minor-aodv/uav-crypto-aodv -B/mnt/e/minor-aodv/uav-crypto-aodv/build --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/gmake  -f CMakeFiles/Makefile2 uav_energy
+gmake[1]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+/usr/bin/cmake -S/mnt/e/minor-aodv/uav-crypto-aodv -B/mnt/e/minor-aodv/uav-crypto-aodv/build --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/cmake -E cmake_progress_start /mnt/e/minor-aodv/uav-crypto-aodv/build/CMakeFiles 2
+/usr/bin/gmake  -f CMakeFiles/Makefile2 src/energy/CMakeFiles/uav_energy.dir/all
+gmake[2]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+/usr/bin/gmake  -f src/energy/CMakeFiles/uav_energy.dir/build.make src/energy/CMakeFiles/uav_energy.dir/depend
+gmake[3]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /mnt/e/minor-aodv/uav-crypto-aodv /mnt/e/minor-aodv/uav-crypto-aodv/src/energy /mnt/e/minor-aodv/uav-crypto-aodv/build /mnt/e/minor-aodv/uav-crypto-aodv/build/src/energy /mnt/e/minor-aodv/uav-crypto-aodv/build/src/energy/CMakeFiles/uav_energy.dir/DependInfo.cmake "--color="
+gmake[3]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+/usr/bin/gmake  -f src/energy/CMakeFiles/uav_energy.dir/build.make src/energy/CMakeFiles/uav_energy.dir/build
+gmake[3]: Entering directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+[ 50%] Building CXX object src/energy/CMakeFiles/uav_energy.dir/energy_helper.cc.o
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/energy && /usr/bin/c++  -I/mnt/e/minor-aodv/uav-crypto-aodv/src -I/home/rky_cse/ns-3.46/build/include -I/mnt/e/minor-aodv/uav-crypto-aodv/src/energy -isystem /home/rky_cse/ns-3.46 -O3 -DNDEBUG -std=c++20 -fPIC -MD -MT src/energy/CMakeFiles/uav_energy.dir/energy_helper.cc.o -MF CMakeFiles/uav_energy.dir/energy_helper.cc.o.d -o CMakeFiles/uav_energy.dir/energy_helper.cc.o -c /mnt/e/minor-aodv/uav-crypto-aodv/src/energy/energy_helper.cc
+[100%] Linking CXX static library ../../lib/libuav_energy.a
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/energy && /usr/bin/cmake -P CMakeFiles/uav_energy.dir/cmake_clean_target.cmake
+cd /mnt/e/minor-aodv/uav-crypto-aodv/build/src/energy && /usr/bin/cmake -E cmake_link_script CMakeFiles/uav_energy.dir/link.txt --verbose=1
+/usr/bin/ar qc ../../lib/libuav_energy.a CMakeFiles/uav_energy.dir/energy_helper.cc.o
+/usr/bin/ranlib ../../lib/libuav_energy.a
+gmake[3]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+[100%] Built target uav_energy
+gmake[2]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'
+/usr/bin/cmake -E cmake_progress_start /mnt/e/minor-aodv/uav-crypto-aodv/build/CMakeFiles 0
+gmake[1]: Leaving directory '/mnt/e/minor-aodv/uav-crypto-aodv/build'

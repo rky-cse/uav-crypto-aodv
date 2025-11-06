@@ -1,0 +1,2 @@
+/usr/bin/ar qc libuav_aodv_ext.a CMakeFiles/uav_aodv_ext.dir/aodv_helper_ext.cc.o
+/usr/bin/ranlib libuav_aodv_ext.a
